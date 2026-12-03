@@ -50,6 +50,30 @@ trusted.
   Reading it during shaking is a risk to test on the rig first.
 - **Source:** `Ma2026`, PDF p. 4; F5.
 
+### F20 · The clay degradation index assumes strain-controlled tests
+
+- **Keywords:** stiffness, cycles, cyclic softening
+- Idriss et al. define the degradation index δ = G_N/G_1 with
+  t = −log δ / log N for tests that hold the cyclic strain fixed. A shaking
+  table fixes the motion of the table, not the strain in the sample. So
+  the thesis can report (Vs/Vs₀)² against N, but fitting t and comparing
+  it with published values needs a caveat. The same source says that
+  clays with higher PI degrade less.
+- **Source:** `Mortezaie2012` p. 33 (Eq. 2.1–2.2) and p. 49, read in full
+  by a helper agent; `Idriss1978`, abstract only.
+
+### F22 · Vs between blocks measures a different stiffness than δ
+
+- **Keywords:** Vs, stiffness, cycles
+- Corrects F14. A Vs reading taken while the table is stopped gives the
+  small-strain stiffness G_max after N cycles. Idriss et al.'s δ is a
+  ratio of secant moduli at the cyclic strain, measured during loading.
+  So (Vs/Vs₀)² is not the same ratio as δ. The two can only be compared
+  in trend, not in value.
+- **Source:** `Wair2012` p. 1 (G_max = ρVs² holds at strains of about
+  10⁻³% or less); `Mortezaie2012` p. 33 (δ is a secant modulus ratio).
+  Both read in full by a helper agent.
+
 ## Proposals
 
 ### P1 · Track Vs during shaking
@@ -63,3 +87,14 @@ trusted.
 
 - **Keywords:** repeatability
 - Run each condition at least 3 times and report error bars (F7).
+
+## Open questions
+
+### Q8 · Does pore pressure drain while Vs is read?
+
+- **Keywords:** pore water pressure, drainage, Vs, cycles
+- Vs is read in a pause between blocks of cycles. If pore water pressure
+  drains during the pause, Vs recovers (F16), and the reading understates
+  the loss of stiffness. This matters most for the 40% sand mixture. How
+  long the pause lasts, and whether pore pressure can be logged (P3), is
+  for Bab III.

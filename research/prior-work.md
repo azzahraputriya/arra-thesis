@@ -42,6 +42,7 @@ permission. Section and table numbers in this folder refer to those drafts.
 
 ### F14 · More plastic soils lose less stiffness under cycles
 
+- **Status:** corrected by F22 (the last sentence).
 - **Keywords:** plasticity index, stiffness, cycles, cyclic softening
 - Vucetic & Dobry: soils with higher PI stay closer to linear at small
   strain and degrade less at larger strain. Idriss et al. describe clay
@@ -85,6 +86,16 @@ permission. Section and table numbers in this folder refer to those drafts.
 - This is a web search, not a database search. It does not prove the study
   has never been done.
 - **Source:** the searches above, with F15 and F16.
+
+### F21 · Clay keeps part of its effective stress under cycles
+
+- **Keywords:** pore water pressure, liquefaction, cyclic softening
+- In Boulanger & Idriss's examples, sand reaches r_u = 100% (zero effective
+  stress, "initial liquefaction"). Cloverdale clay levels off near
+  r_u = 80%, keeping about 20% of its effective stress. A pore pressure
+  sensor (P3) would show this difference directly.
+- **Source:** `Boulanger2004` p. 2-3 and p. 2-6, read in full by a helper
+  agent.
 
 ## Open questions
 
