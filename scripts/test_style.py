@@ -17,7 +17,11 @@ CACHE = {w: ("baku", "") for w in
          "contoh sitasi nilai gelombang butir tanah pasir bangunan subbab dan di lihat hasil "
          "hal ini menunjukkan bahwa uji tulis kata pengantar abstrak sini pada potensi tinjauan pendahuluan".split()}
 CACHE.update({"likuifaksi": ("tidak-baku", "likuefaksi"), "dimana": ("tidak-ada", ""),
-              "shear": ("tidak-ada", ""), "gelombangnya": ("tidak-ada", "")})
+              "shear": ("tidak-ada", ""), "gelombangnya": ("tidak-ada", ""),
+              "didalam": ("tidak-ada", ""), "mendalam": ("baku", ""),
+              "dirubah": ("tidak-ada", ""), "merubah": ("tidak-baku", "mengubah"), "diukur": ("tidak-ada", ""), "mengukur": ("baku", ""),
+              "diteliti": ("tidak-ada", ""), "meneliti": ("baku", ""), "menteliti": ("tidak-ada", ""),
+              "diambil": ("tidak-ada", "")})
 
 
 class ParseKbbiTest(unittest.TestCase):
@@ -154,6 +158,48 @@ class CheckTest(unittest.TestCase):
 
     def test_clitic_falls_back_to_base(self):
         self.assertEqual(self.errors("Contoh gelombangnya.\n"), [])
+
+    def test_passive_falls_back_to_active_form(self):
+        self.assertEqual(self.errors("Contoh diukur dan diteliti.\n"), [])
+
+    def test_passive_warns_until_active_form_looked_up(self):
+        errors, warnings = self.run_check("Contoh diambil.\n")
+        self.assertEqual(errors, [])
+        self.assertTrue(any("'diambil'" in m for _, _, m in warnings))
+
+    def test_update_looks_up_forms_of_cached_missing_word(self):
+        path = self.root / "thesis/chapters/01-x.tex"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("Contoh diambil.\n")
+        cache = dict(CACHE)
+        with mock.patch.object(style, "fetch_kbbi", return_value=("baku", "")) as fetch, \
+                mock.patch.object(style.time, "sleep"), redirect_stdout(io.StringIO()):
+            style.update(self.root / "thesis", cache)
+        self.assertIn("mengambil", [c.args[0] for c in fetch.call_args_list])
+        self.assertEqual(style.judge("diambil", cache, set()), None)
+
+    def test_place_word_after_di_stays_an_error(self):
+        self.assertError("Contoh didalam tanah.\n", "'didalam' is not in KBBI")
+
+    def test_non_standard_active_form_names_the_standard(self):
+        self.assertError("Contoh dirubah.\n", "KBBI gives 'mengubah'")
+
+    def test_update_stops_after_a_form_vouches(self):
+        path = self.root / "thesis/chapters/01-x.tex"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("Contoh dikenal.\n")
+        cache = dict(CACHE, dikenal=("tidak-ada", ""))
+        with mock.patch.object(style, "fetch_kbbi", return_value=("baku", "")) as fetch, \
+                mock.patch.object(style.time, "sleep"), redirect_stdout(io.StringIO()):
+            style.update(self.root / "thesis", cache)
+        self.assertEqual([c.args[0] for c in fetch.call_args_list], ["mengenal"])
+
+    def test_active_forms(self):
+        cases = {"ukur": "mengukur", "teliti": "meneliti", "sajikan": "menyajikan",
+                 "pakai": "memakai", "bahas": "membahas", "jual": "menjual", "lihat": "melihat",
+                 "kritik": "mengkritik", "cat": "mengecat"}
+        for stem, active in cases.items():
+            self.assertIn(active, style.active_forms(stem))
 
     def test_reduplication_checks_base(self):
         self.assertEqual(self.errors("Contoh butir-butir tanah.\n"), [])

@@ -219,12 +219,50 @@ def fetch_kbbi(word):
         return None
 
 
+# The preposition di is written apart from these (di dalam, not didalam). Without
+# this list didalam would pass through the unrelated verb mendalam.
+PLACE_WORDS = set("""mana sana sini situ dalam luar atas bawah tengah samping antara sekitar
+    sebelah depan belakang muka balik""".split())
+
+
+def active_forms(stem):
+    """KBBI has no entries for di- passives, so the meN- form vouches for them.
+
+    Trying both forms for k, p, t and s (and menge- for short roots) costs a
+    lookup or two, and may accept a passive built on a wrong active form.
+    """
+    if stem in PLACE_WORDS:
+        return []
+    c = stem[0]
+    if c in "aeiough":
+        forms = ["meng" + stem]
+    elif c == "k":
+        forms = ["meng" + stem[1:], "meng" + stem]
+    elif c == "t":
+        forms = ["men" + stem[1:], "men" + stem]
+    elif c == "s":
+        forms = ["meny" + stem[1:], "men" + stem]
+    elif c == "p":
+        forms = ["mem" + stem[1:], "mem" + stem]
+    elif c in "bfv":
+        forms = ["mem" + stem]
+    elif c in "cdjz":
+        forms = ["men" + stem]
+    else:
+        forms = ["me" + stem]
+    if sum(ch in "aeiou" for ch in stem) == 1:
+        forms.append("menge" + stem)
+    return forms
+
+
 def lookups(word):
-    """The word, then the word without a clitic (gelombangnya -> gelombang)."""
+    """The word, then forms that vouch for it: without a clitic, and the active form of a passive."""
     yield word
-    for c in CLITICS:
-        if word.endswith(c) and len(word) - len(c) >= 3:
-            yield word[: -len(c)]
+    base = next((word[: -len(c)] for c in CLITICS if word.endswith(c) and len(word) - len(c) >= 3), word)
+    if base != word:
+        yield base
+    if base.startswith("di") and len(base) >= 5:
+        yield from active_forms(base[2:])
 
 
 def judge(word, cache, allowed):
@@ -239,11 +277,15 @@ def judge(word, cache, allowed):
     unchecked = "unchecked", f"'{word}' hasn't been checked against KBBI yet; run `make kbbi` (D7)"
     if status is None:
         return unchecked
-    for base in list(lookups(word))[1:]:
-        if cache.get(base, (None,))[0] == "baku":
-            return None
-        if base not in cache:
-            return unchecked
+    bases = list(lookups(word))[1:]
+    if any(cache.get(b, (None,))[0] == "baku" for b in bases):
+        return None
+    if any(b not in cache for b in bases):
+        return unchecked
+    for b in bases:
+        status, standard = cache[b]
+        if status == "tidak-baku":
+            return "error", f"'{word}' is not in KBBI, and '{b}' is not standard; KBBI gives '{standard}' (D4)"
     return "error", (f"'{word}' is not in KBBI: fix the spelling, put a foreign term in \\textit{{}} (D5),"
             " or add it to style/allow.txt")
 
@@ -283,11 +325,26 @@ def update(root, cache):
         if path.name != "main.tex":
             _, prose, headings = prepare(tex_text(path))
             needed += [w for _, w in words(prose, headings)]
-    queue = [w for w in dict.fromkeys(needed) if w not in allowed and w not in cache]
+    queue, vouches_for = [], {}
+    for w in dict.fromkeys(needed):
+        if w in allowed:
+            continue
+        if w not in cache:
+            forms = [w]
+        elif cache[w][0] == "tidak-ada":  # may still pass through a form not looked up yet
+            forms = list(lookups(w))[1:]
+        else:
+            continue
+        for form in forms:
+            if form not in cache and form not in queue:
+                queue.append(form)
+                vouches_for.setdefault(form, w)
     failed = []
     try:  # save whatever was looked up, even if the run is cut short
         while queue:
             word = queue.pop(0)
+            if word in vouches_for and judge(vouches_for[word], cache, allowed) is None:
+                continue  # an earlier form already vouched for it; save the lookup
             try:
                 answer = fetch_kbbi(word)
             except DailyLimit:
@@ -302,7 +359,10 @@ def update(root, cache):
             cache[word] = answer
             print(f"kbbi: {word} -> {answer[0]} {answer[1]}".rstrip())
             if answer[0] == "tidak-ada":
-                queue += [b for b in list(lookups(word))[1:] if b not in cache and b not in queue]
+                for b in list(lookups(word))[1:]:
+                    if b not in cache and b not in queue:
+                        queue.append(b)
+                        vouches_for.setdefault(b, word)
     finally:
         save_cache(cache)
     if failed:
