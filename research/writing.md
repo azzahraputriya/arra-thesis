@@ -21,7 +21,7 @@ How the thesis text is written: spelling, numbers, italics and style. The
 
 ### D4 · Spell every word as KBBI's standard (baku) form
 
-- **Date:** 2026-11-07 · **Status:** decided, amended by D7
+- **Date:** 2026-11-07 · **Status:** decided, amended by D7 and D9
 - **Keywords:** KBBI
 - **What:** Every Indonesian word must be in KBBI in its standard form. The
   `style` check looks each new word up in KBBI daring and keeps the answer
@@ -67,6 +67,22 @@ How the thesis text is written: spelling, numbers, italics and style. The
   both hold KBBI edition III from 2008 (F12).
 - **Revisit if:** Arra gets a KBBI account. Then add login to `make kbbi`
   and make these words errors again.
+
+### D9 · A di- passive passes through its meN- form
+
+- **Date:** 2026-12-03 · **Status:** decided
+- **Keywords:** KBBI
+- **What:** Amends D4. KBBI lists *mengukur* under *ukur* but has no entry
+  for *diukur*, so the check accepts a di- word when its meN- form is
+  standard in KBBI. Words after the preposition *di* (*di dalam*,
+  *di mana*) are excluded, so *didalam* and *dimana* still fail.
+- **Why:** The first Bab I draft hit errors on *diukur*, *diteliti*,
+  *ditentukan* and *dianggap*, all standard Indonesian.
+- **Considered:** Adding each passive to `style/allow.txt`. Rejected: the
+  list would grow with every chapter, and allow.txt is for names and
+  units.
+- **Revisit if:** a wrong passive slips through because one of the guessed
+  meN- forms happens to be a real word.
 
 ## Findings
 
