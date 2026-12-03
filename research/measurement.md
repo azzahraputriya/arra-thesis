@@ -40,6 +40,16 @@ trusted.
   using standard minimum and maximum density tests.
 - **Source:** S1 Table IV.1 and V.1, S2 V.1.
 
+### F18 · Bender elements failed during strong shaking
+
+- **Keywords:** Vs, shaker table, cycles, prior work
+- In Ma et al.'s centrifuge tests, the shaking table's vibration made the
+  bender elements fail during shaking. Vs could only be read once shaking
+  stopped. S1 did read Vs during its slow drained test at 0.5 Hz (F5). So
+  reading Vs between blocks of cycles, as P1 says, is the safer design.
+  Reading it during shaking is a risk to test on the rig first.
+- **Source:** `Ma2026`, PDF p. 4; F5.
+
 ## Proposals
 
 ### P1 · Track Vs during shaking
