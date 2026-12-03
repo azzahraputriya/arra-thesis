@@ -1,0 +1,179 @@
+\chapter{TINJAUAN PUSTAKA}
+\label{ch:tinjauan-pustaka}
+
+\section{Gelombang Geser dan Kekakuan Tanah}
+
+\subsection{Kecepatan Gelombang Geser dan Modulus Geser}
+
+Kecepatan gelombang geser ($V_s$) berkaitan langsung dengan kekakuan tanah.
+Pada regangan kecil, modulus geser maksimum $G_{\max}$ memenuhi
+\begin{equation}
+  G_{\max} = \rho V_s^2,
+  \label{eq:gmax}
+\end{equation}
+dengan $\rho$ massa jenis tanah \cite{Wair2012}. $G_{\max}$ dan $V_s$
+terutama ditentukan oleh massa jenis, angka pori, dan tegangan efektif tanah.
+Jenis tanah, umur, lingkungan pengendapan, sementasi, dan riwayat tegangan
+memberi pengaruh sekunder \cite{Wair2012}.
+
+Persamaan~\eqref{eq:gmax} menjadi dasar penelitian ini. Jika massa jenis
+sampel dianggap tetap selama pengujian, rasio kekakuan setelah $N$ siklus
+terhadap kekakuan awal dapat dihitung dari $V_s$ saja:
+\begin{equation}
+  \frac{G_{\max,N}}{G_{\max,0}} = \left( \frac{V_{s,N}}{V_{s0}} \right)^2 .
+  \label{eq:rasio-kekakuan}
+\end{equation}
+Karena $V_s$ diukur ketika getaran dihentikan, rasio ini menyatakan
+kekakuan regangan kecil setelah sejumlah siklus, bukan modulus geser sekan
+selama getaran berlangsung.
+
+\subsection{Pengukuran Kecepatan Gelombang Geser di Laboratorium}
+
+Di laboratorium, $G_{\max}$ dapat diukur dengan alat \textit{resonant column}
+atau \textit{bender element} \cite{Wair2012}. Pada metode yang kedua,
+$V_s$ dihitung dari jarak rambat gelombang $L$ dan waktu rambatnya
+$\Delta t$:
+\begin{equation}
+  V_s = \frac{L}{\Delta t}.
+  \label{eq:vs}
+\end{equation}
+Kotak uji pada penelitian sebelumnya menggunakan pemancar dan penerima
+gelombang S yang digerakkan oleh \textit{sonic viewer}
+\cite{Sopianti2025,Priatna2026}. Alat ini bekerja dengan prinsip waktu
+rambat yang sama. Jarak rambat mudah ditentukan, tetapi penentuan waktu
+tiba gelombang geser pada penerima belum memiliki kesepakatan internasional
+dan menjadi sumber perbedaan utama antarlaboratorium \cite{Yamashita2009}. Jika jarak antara
+pemancar dan penerima pendek, sinyal yang diterima sering terganggu oleh
+efek medan dekat (\textit{near-field effect}), yang diduga berasal dari
+gelombang P yang tiba lebih dahulu. Waktu tiba dapat ditentukan dalam
+domain waktu, dengan korelasi silang, atau dalam domain frekuensi
+\cite{Yamashita2009}.
+
+\section{Tegangan Efektif dan Tekanan Air Pori}
+
+Tegangan efektif $\sigma'$ dalam tanah adalah selisih antara tegangan total
+$\sigma$ dan tekanan air pori $u$ \cite{Samtani2006}:
+\begin{equation}
+  \sigma' = \sigma - u.
+  \label{eq:tegangan-efektif}
+\end{equation}
+Karena $V_s$ dipengaruhi oleh tegangan efektif \cite{Wair2012}, kenaikan
+tekanan air pori selama beban siklik menurunkan tegangan efektif dan,
+bersamaan dengan itu, menurunkan kekakuan tanah. Kenaikan tekanan air pori
+dinyatakan dengan rasio tekanan air pori ekses $r_u$. Nilai $r_u = 100\%$ berarti tegangan
+efektif sampel untuk sementara bernilai nol \cite{Boulanger2004}.
+
+\section{Kekakuan Tanah di Bawah Beban Siklik}
+
+\subsection{Penurunan Modulus terhadap Regangan}
+
+Modulus geser tanah sangat bergantung pada besar regangan. $G_{\max}$
+berlaku untuk regangan sekitar $10^{-3}\%$ atau lebih kecil. Pada regangan
+yang lebih besar, modulus geser diperkirakan dari $G_{\max}$ dengan kurva
+reduksi modulus $G/G_{\max}$ \cite{Wair2012}. \cite{Vucetic1991} menunjukkan
+bahwa bentuk kurva ini bergantung pada indeks plastisitas: tanah dengan
+indeks plastisitas lebih tinggi berperilaku lebih linear pada regangan kecil
+dan mengalami penurunan modulus lebih kecil pada regangan besar.
+
+\subsection{Degradasi terhadap Jumlah Siklus}
+
+Pada lempung, kekakuan juga turun seiring bertambahnya jumlah siklus.
+Penurunan ini dinyatakan dengan indeks degradasi $\delta$ dan parameter
+degradasi $t$ yang diusulkan oleh \cite{Idriss1978}, sebagaimana dikutip
+oleh \cite{Mortezaie2012}:
+\begin{equation}
+  \delta = \frac{G_N}{G_1}, \qquad t = -\frac{\log \delta}{\log N},
+  \label{eq:degradasi}
+\end{equation}
+dengan $G_N$ dan $G_1$ modulus geser sekan pada siklus ke-$N$ dan siklus
+pertama \cite{Mortezaie2012}. Lempung dengan indeks plastisitas lebih tinggi
+mengalami degradasi lebih kecil \cite{Mortezaie2012}.
+
+Definisi pada Persamaan~\eqref{eq:degradasi} berlaku untuk uji dengan
+amplitudo regangan siklik tetap (\textit{strain-controlled})
+\cite{Mortezaie2012}. Penelitian ini berbeda dalam dua hal. Pertama, meja
+getar mengendalikan gerak meja, bukan regangan di dalam sampel. Kedua,
+$\delta$ adalah rasio modulus sekan pada regangan siklik, sedangkan
+Persamaan~\eqref{eq:rasio-kekakuan} adalah rasio kekakuan regangan kecil.
+Karena itu, penelitian ini melaporkan rasio
+Persamaan~\eqref{eq:rasio-kekakuan} terhadap jumlah siklus, dan hasilnya
+hanya dibandingkan secara kualitatif dengan nilai $\delta$ dan $t$ dari uji
+\textit{strain-controlled}.
+
+\section{Likuefaksi dan Pelunakan Siklik}
+
+\subsection{Likuefaksi pada Pasir}
+
+Pada pasir jenuh yang dibebani secara siklik tanpa drainase, tekanan air
+pori ekses naik secara bertahap dan tegangan efektif rata-rata turun.
+Rasio tekanan air pori ekses dapat mencapai $r_u = 100\%$, yaitu keadaan
+ketika sampel untuk sementara tidak memiliki tegangan efektif. Keadaan ini
+disebut likuefaksi awal (\textit{initial liquefaction}) \cite{Boulanger2004}.
+Pada keadaan tersebut, kekakuan geser pasir hampir nol \cite{Boulanger2004}.
+
+\subsection{Tanah yang Berperilaku seperti Pasir dan seperti Lempung}
+
+\cite{Boulanger2004} membedakan tanah berbutir halus yang berperilaku
+seperti pasir dan yang berperilaku seperti lempung. Mereka menggunakan
+istilah likuefaksi untuk jenis pertama dan istilah \textit{cyclic failure}
+untuk jenis kedua. Peralihan antara keduanya
+terjadi pada indeks plastisitas sekitar 3 hingga 8. Untuk keperluan praktis,
+tanah dengan $\mathrm{PI} \ge 7$ dianggap berperilaku seperti lempung
+\cite{Boulanger2004}. \cite{Boulanger2006} kemudian menyebut kegagalan pada
+tanah jenis kedua sebagai pelunakan siklik (\textit{cyclic softening}).
+
+Perbedaan kedua jenis tanah tampak pada tekanan air pori. Pada contoh
+lempung Cloverdale, $r_u$ berhenti naik pada sekitar 80\%, sehingga sampel
+selalu mempertahankan sekitar 20\% tegangan efektif awalnya. Kurva
+tegangan--regangan lempung juga tidak menunjukkan bagian datar dengan
+kekakuan hampir nol seperti pada pasir yang mencapai $r_u = 100\%$
+\cite{Boulanger2004}.
+
+\subsection{Kecepatan Gelombang Geser sebagai Indikator}
+
+\cite{Andrus2000} mengembangkan penilaian ketahanan likuefaksi berdasarkan
+$V_s$. Penggunaan $V_s$ untuk tujuan ini beralasan karena $V_s$ dan
+ketahanan likuefaksi dipengaruhi oleh faktor yang sama, misalnya angka pori,
+keadaan tegangan, riwayat tegangan, dan umur geologi \cite{Andrus2003}.
+
+\section{Batas Atterberg dan Campuran Lempung--Pasir}
+
+\subsection{Batas Atterberg}
+
+Batas cair (LL) dan batas plastis (PL) adalah kadar air pada batas
+perubahan perilaku tanah berbutir halus. Selisih keduanya adalah indeks
+plastisitas \cite{Samtani2006}:
+\begin{equation}
+  \mathrm{PI} = \mathrm{LL} - \mathrm{PL}.
+  \label{eq:pi}
+\end{equation}
+Uji batas Atterberg dilakukan pada bagian tanah yang lolos saringan
+nomor 40 (0,425~mm) \cite{Samtani2006}. Butir pasir yang lebih kasar dari
+ukuran ini tidak ikut diuji, sehingga penambahan pasir kasar ke dalam
+lempung tidak mengubah indeks plastisitas yang terukur.
+
+\subsection{Perilaku Siklik Campuran Lempung dan Pasir}
+
+\cite{Sun2024} menguji lempung laut dengan kadar pasir 0, 25, 50, dan 75\%
+pada uji \textit{cyclic direct simple shear}. Makin tinggi kadar pasir,
+makin cepat tegangan efektif turun dan regangan geser bertambah.
+\cite{Gu2022} menggetarkan pasir dengan kadar lempung 0, 10, dan 20\% pada
+uji meja getar \textit{centrifuge}. Ketahanan likuefaksi naik dari kadar
+lempung 0 ke 10\%, lalu turun dari 10 ke 20\%.
+
+\section{Penelitian Terdahulu}
+
+Dua penelitian sebelumnya di laboratorium yang sama menduga potensi
+likuefaksi pasir jenuh dengan mengukur $V_s$ pada meja getar, masing-masing
+dengan pasir Ottawa \cite{Sopianti2025} dan pasir Garut \cite{Priatna2026}.
+Pada pengujian tanpa drainase di kedua penelitian tersebut, $V_s$ diukur
+sebelum atau sesudah penggetaran, dan likuefaksi ditentukan secara visual.
+
+Perubahan $V_s$ selama penggetaran sudah diukur pada uji meja getar
+\textit{centrifuge} dengan medium pasir. $V_s$ turun ketika tekanan air pori
+ekses naik dan pulih kembali ketika tekanan tersebut berkurang
+\cite{Lee2012}. Pada pasir berlanau, getaran kuat menurunkan $V_s$ dari 206
+menjadi 78~m/s, tetapi sensor tidak dapat bekerja selama getaran kuat
+berlangsung, sehingga $V_s$ baru terukur setelah getaran berhenti
+\cite{Ma2026}. Belum ditemukan penelitian yang mengukur $V_s$ di bawah
+beban siklik pada rangkaian campuran lempung dan pasir.
