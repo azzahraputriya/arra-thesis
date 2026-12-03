@@ -57,6 +57,7 @@ trusted.
 - **Keywords:** Vs, stiffness, cyclic softening, cycles
 - Since G = ρVs², the ratio (Vs/Vs₀)² shows how much stiffness the clay has
   lost after each block of cycles. This replaces the screwdriver (F3, F5).
+- **Status:** chosen by D8.
 
 ### P4 · Repeat each test
 
