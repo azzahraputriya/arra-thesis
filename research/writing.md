@@ -84,6 +84,19 @@ How the thesis text is written: spelling, numbers, italics and style. The
 - **Revisit if:** a wrong passive slips through because one of the guessed
   meN- forms happens to be a real word.
 
+### D10 · Join two authors with "dan" in citations and references
+
+- **Date:** 2026-12-03 · **Status:** decided
+- **Keywords:** citation
+- **What:** Citations and the reference list print "Boulanger dan Idriss",
+  not "Boulanger and Idriss". Three or more authors still print "et al.".
+- **Why:** The body is in Bahasa Indonesia, and the stock apalike style
+  prints the English "and". The template now uses `apalike-id.bst`, a
+  renamed copy with only that change (its license requires the rename).
+- **Considered:** Writing "dkk." for three or more authors as well. Not
+  done yet: "et al." is common in Indonesian theses, and nobody has asked
+  for it.
+
 ## Findings
 
 ### F9 · KBBI on words from the earlier theses
