@@ -28,6 +28,7 @@ thesis text uses.
 | acceleration | percepatan | Peak acceleration of the shaker table, in m/s² or g |
 | amplitude | amplitudo | How far the shaker table moves from its centre, in cm |
 | Atterberg limits | batas Atterberg | The water contents where clay turns from brittle to plastic (plastic limit, PL) and from plastic to liquid (liquid limit, LL) |
+| citation | sitasi | How a source is cited in the text and listed in the references |
 | consolidation | konsolidasi | Squeezing water out of a soil under a steady load, so it becomes denser and stiffer |
 | cyclic softening | pelunakan siklik | Clay losing stiffness and strength step by step under repeated shaking |
 | cycles | jumlah siklus | Number of back-and-forth shaking motions applied |

@@ -17,6 +17,8 @@
 %     PDFs came out US Letter.
 %   - No \nocite{*}: the reference list only shows works actually cited.
 %   - Loads icomma, so decimal commas in math ($1,5$) print without a space.
+%   - References join two authors with "dan", not "and": apalike-id.bst,
+%     a renamed copy of apalike.bst with only that change.
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesClass{itbfisika}[2026/11/07 ITB Sarjana Fisika Buku TA]
 
@@ -324,7 +326,7 @@
   \itb@halaman{DAFTAR PUSTAKA}
   \renewcommand{\refname}{}
   \begin{center}\textbf{\large DAFTAR PUSTAKA}\\[1em]\end{center}
-  \bibliographystyle{apalike}
+  \bibliographystyle{apalike-id}
   \bibliography{#1}}
 
 % --- Content environments ----------------------------------------------------
