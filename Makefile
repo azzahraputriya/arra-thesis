@@ -9,7 +9,7 @@ pdf:
 	mkdir -p build
 	tectonic -Z search-path=template --outdir build thesis/main.tex
 
-# Checks the CLAUDE.md writing rules, then the checker's own tests.
+# Checks the AGENTS.md writing rules, then the checker's own tests.
 lint:
 	python3 scripts/lint.py
 	python3 -m unittest discover -s scripts -q
