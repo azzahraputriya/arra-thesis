@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Check the thesis sources against the rules in CLAUDE.md.
+"""Check the thesis sources against the rules in AGENTS.md.
 
 Usage: python3 scripts/lint.py [thesis_dir]   (default: thesis)
 Prints one `path:line: message` per problem and exits 1 if there are any.
 
-Only rules CLAUDE.md already sets live here. The writing style (decimal
+Only rules AGENTS.md already sets live here. The writing style (decimal
 comma, KBBI spelling, italics) is checked by style.py.
 """
 import os
