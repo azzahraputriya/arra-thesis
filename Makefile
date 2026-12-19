@@ -25,7 +25,12 @@ style:
 kbbi:
 	python3 scripts/style.py --update
 
+# Serves the PDF at http://127.0.0.1:8765/ and rebuilds it after every edit.
+# The T3 Code button "Lihat PDF" runs this and opens it in the side panel.
+preview:
+	python3 scripts/preview.py
+
 clean:
 	rm -rf build
 
-.PHONY: pdf lint style kbbi clean
+.PHONY: pdf lint style kbbi preview clean

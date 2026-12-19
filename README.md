@@ -28,6 +28,21 @@ Check it works: run `/ars-plan` and describe the thesis.
 | `thesis/figures/` | Images |
 | `research/` | Why we chose what we chose, by topic. Start at `research/README.md` |
 
+## Writing without LaTeX
+
+You don't need to know LaTeX. In T3 Code, press **Lihat PDF** at the top of the
+project. The thesis PDF opens in the side panel and updates itself whenever an
+agent changes the text. Read it there, then tell the agent what to change in
+plain words: quote a sentence, or name a section or a topic.
+
+- "Kalimat 'Pasir lepas jenuh ...' kurang jelas, perbaiki."
+- "Tambahkan paragraf di Bab II tentang pengaruh frekuensi getaran."
+- "Buat subbab baru di Bab III tentang persiapan sampel."
+
+The agent handles the LaTeX, the checks and the PR. When you're happy with the
+changes, say so, and the agent opens a PR. It merges only when you tell it to.
+Without T3 Code, run `make preview` and open http://127.0.0.1:8765/.
+
 ## Where to start
 
 | I want to... | Say or run |

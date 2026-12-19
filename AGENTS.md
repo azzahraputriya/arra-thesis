@@ -4,6 +4,35 @@ Azzahra Putriya Ahmad's (Arra's) thesis. This repo's instructions override any p
 
 Research and writing run through `academic-research-skills` (ARS), configured in `.claude/settings.json` for Claude Code and usable as standard `SKILL.md` skills in other agents.
 
+## Working with Arra
+
+Arra doesn't write LaTeX and shouldn't have to learn it, or learn the tools
+below. Arra reads the PDF and tells you, in plain words, what to change.
+Everything technical is your job.
+
+- **Reading:** Arra presses **Lihat PDF** in T3 Code (it runs `make preview`).
+  The side panel shows `build/main.pdf` and reloads it after every edit you
+  make. If the build breaks, a red bar shows the error: fix it before you
+  answer.
+- **Asking:** Arra quotes a sentence, or names a page, section or topic, and
+  says what to do ("tambahkan paragraf tentang ...", "kalimat ini kurang
+  jelas", "buat subbab baru tentang ..."). Find the place yourself (search
+  `thesis/` for the quoted words) and make the change. Don't ask Arra for a
+  file name or line number.
+- **Answering:** say what changed in plain Bahasa Indonesia, quoting the new
+  sentences as they read in the PDF, not as LaTeX. Never ask Arra to run a
+  command, read a log, or edit a `.tex` file.
+- **ARS:** for a small edit (a sentence, a paragraph, a number, a
+  reordering), edit directly, without an ARS mode. Use ARS when the request
+  needs it: a literature search, a citation check, a new section or chapter
+  drafted from sources, or a review of a draft. ARS's checkpoints go to Arra
+  only when the choice is Arra's (what to claim, which sources to trust,
+  how to frame a chapter); settle the rest yourself and say what you chose.
+- **Saving:** every rule below (lint, style, KBBI, research trail, branch,
+  PR) still applies, and you do all of it. When Arra is happy with a batch of
+  changes, open the PR yourself, then tell Arra in one line what it records.
+  Merge only when Arra says so.
+
 ## Writing in LaTeX
 
 The thesis output is LaTeX, built with `make` (tectonic) into `build/main.pdf`.
