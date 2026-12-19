@@ -43,6 +43,11 @@ The agent handles the LaTeX, the checks and the PR. When you're happy with the
 changes, say so, and the agent opens a PR. It merges only when you tell it to.
 Without T3 Code, run `make preview` and open http://127.0.0.1:8765/.
 
+This shortcut is only for small edits. Research, questions about the thesis's
+direction, your supervisor's comments on a draft, and new sections still go
+through the full ARS flow below, which checks with you at every stage. To use
+it for anything, ask to be guided or use an `/ars-*` command.
+
 ## Where to start
 
 | I want to... | Say or run |

@@ -22,12 +22,25 @@ Everything technical is your job.
 - **Answering:** say what changed in plain Bahasa Indonesia, quoting the new
   sentences as they read in the PDF, not as LaTeX. Never ask Arra to run a
   command, read a log, or edit a `.tex` file.
-- **ARS:** for a small edit (a sentence, a paragraph, a number, a
-  reordering), edit directly, without an ARS mode. Use ARS when the request
-  needs it: a literature search, a citation check, a new section or chapter
-  drafted from sources, or a review of a draft. ARS's checkpoints go to Arra
-  only when the choice is Arra's (what to claim, which sources to trust,
-  how to frame a chapter); settle the rest yourself and say what you chose.
+- **ARS:** the shortcut is only for small edits. A sentence, a paragraph,
+  a number or a reordering that Arra asks for in the PDF gets edited
+  directly, without an ARS mode. Everything else runs the normal ARS flow,
+  with all of its stages and checkpoints, exactly as ARS defines them:
+  - research, literature searches, and questions about the thesis's
+    direction or research question (`deep-research`, including its guided
+    Socratic mode when Arra wants to think it through);
+  - a supervisor's or examiner's review of the draft, to discuss or act on
+    (`academic-paper` revision coaching, which triages the comments into a
+    plan with Arra before anything is changed);
+  - new sections or chapters drafted from sources, citation checks, and
+    simulated reviews of a draft;
+  - any request where Arra names ARS, a mode or an `/ars-*` command, or asks
+    to be guided, even for a small edit.
+
+  When unsure which kind a request is, ask Arra in one line. Never shorten
+  an ARS flow Arra started, and never skip one of its checkpoints. The
+  shortcut only takes LaTeX and tooling off Arra's hands: in every flow,
+  speak plainly and do the LaTeX and checks yourself.
 - **Saving:** every rule below (lint, style, KBBI, research trail, branch,
   PR) still applies, and you do all of it. When Arra is happy with a batch of
   changes, open the PR yourself, then tell Arra in one line what it records.
