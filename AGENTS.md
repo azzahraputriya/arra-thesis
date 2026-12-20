@@ -44,7 +44,8 @@ Everything technical is your job.
 - **Saving:** every rule below (lint, style, KBBI, research trail, branch,
   PR) still applies, and you do all of it. When Arra is happy with a batch of
   changes, open the PR yourself, then tell Arra in one line what it records.
-  Merge only when Arra says so.
+  Once its checks pass, squash-merge it yourself: no one else works in this
+  repo, so Arra doesn't need to approve each merge.
 
 ## Writing in LaTeX
 

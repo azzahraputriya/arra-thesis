@@ -50,7 +50,7 @@ plain words: quote a sentence, or name a section or a topic.
 - "Buat subbab baru di Bab III tentang persiapan sampel."
 
 The agent handles the LaTeX, the checks and the PR. When you're happy with the
-changes, say so, and the agent opens a PR. It merges only when you tell it to.
+changes, say so, and the agent opens a PR and merges it once its checks pass.
 Without T3 Code, run `make preview` and open http://127.0.0.1:8765/.
 
 This shortcut is only for small edits. Research, questions about the thesis's
