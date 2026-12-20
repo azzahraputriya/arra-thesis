@@ -3,6 +3,26 @@
 What we measure, how failure is detected, and how far the numbers can be
 trusted.
 
+## Decisions
+
+### D13 · Measure Vp, the P-wave velocity
+
+- **Date:** 2026-12-20 · **Status:** provisional, waiting for Q9
+- **Keywords:** Vp, stiffness, saturation
+- **What:** The wave is the P-wave. Vp is distance over travel time, read
+  with the sonic viewer before shaking and between blocks of cycles. The
+  stiffness ratio is (Vp/Vp₀)², from M = ρVp². Bab I, the title and the
+  aims say Vp. Bab II still says Vs and must be rewritten.
+- **Why:** Arra's choice: S1 and S2 used the S-wave, so the P-wave sets her
+  thesis apart. The supervisor has not confirmed it, and gave no reason
+  for P.
+- **Considered:** Keeping Vs as in S1 and S2 (G = ρVs², F5, F22). It
+  avoids the problem in F24. The rig as S1 and S2 describe it uses
+  S-wave transmitters and receivers (F6). Whether it can also send P is
+  **unverified**.
+- **Revisit if:** the supervisor answers Q9 with "no", or the rig cannot
+  send P-waves.
+
 ## Findings
 
 ### F3 · Both theses detect liquefaction by eye
@@ -74,6 +94,18 @@ trusted.
   10⁻³% or less); `Mortezaie2012` p. 33 (δ is a secant modulus ratio).
   Both read in full by a helper agent.
 
+### F24 · In saturated soil, Vp follows the water
+
+- **Keywords:** Vp, saturation, stiffness
+- A P-wave also travels through water, so in a saturated sample Vp is set
+  mostly by the pore water, not by the stiffness of the grain skeleton.
+  Then M = ρVp² barely shows the loss of stiffness that the thesis wants
+  to track. The S-wave does not pass through water, so Vs does not have
+  this problem.
+- **Source:** **unverified.** From general knowledge and search snippets
+  (Vp is very sensitive to saturation). No source was read in full. To
+  check in the literature pass.
+
 ## Proposals
 
 ### P1 · Track Vs during shaking
@@ -89,6 +121,14 @@ trusted.
 - Run each condition at least 3 times and report error bars (F7).
 
 ## Open questions
+
+### Q9 · Is the P-wave suitable for saturated soil?
+
+- **Keywords:** Vp, saturation, stiffness
+- Ask the supervisor: (a) given F24, does Vp show stiffness loss in
+  saturated sandy clay? (b) Why P? Bab I gives no reason yet, and one
+  sentence is waiting for the answer. (c) Can the rig send P-waves?
+  (d) Is Vp still read between blocks of cycles, as Bab I now says?
 
 ### Q8 · Does pore pressure drain while Vs is read?
 

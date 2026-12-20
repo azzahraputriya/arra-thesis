@@ -20,6 +20,16 @@ Earlier theses and published studies this thesis builds on.
   Laboratorium Menggunakan Medium Pasir Garut*, Tugas Akhir draft, Sarjana
   Fisika ITB, 2026. Supervisor: Gunawan Handayani.
 
+### S3 · Upomo et al. (2023), Petobo flowslide
+
+- **Keywords:** liquefaction
+- Togani Cahyadi Upomo, Muhsiung Chang, Rini Kusumawardani, Galih Ady
+  Prayitno, Chih-Ping Kuo and Untoro Nugroho, "Assessment of Petobo
+  Flowslide Induced by Soil Liquefaction during 2018 Palu-Donggala
+  Indonesian Earthquake", *Sustainability* 15(6), 5371, 2023, DOI
+  10.3390/su15065371. Key `Upomo2023`. Open access under CC BY
+  (Crossref license link: creativecommons.org/licenses/by/4.0).
+
 The S1 and S2 PDFs are kept out of this repo on purpose. They are
 unpublished, and their usage page says copying needs the author's
 permission. Section and table numbers in this folder refer to those drafts.
@@ -96,6 +106,27 @@ permission. Section and table numbers in this folder refer to those drafts.
   sensor (P3) would show this difference directly.
 - **Source:** `Boulanger2004` p. 2-3 and p. 2-6, read in full by a helper
   agent.
+
+### F23 · Palu-Donggala 2018 facts used in Bab I
+
+- **Keywords:** liquefaction
+- Magnitude Mw 7,5 on 28 September 2018. Four flowslides: Balaroa, Petobo,
+  Jono Oge and Sibalaya Selatan. Thousands dead or missing, with no exact
+  number (BNPB, as the paper reports it). The Petobo flow moved more than
+  800 m and covered about 1,64 km². Figure 1 of the paper (map of the four
+  areas) is used as Gambar 1 in Bab I. **Unverified:** the paper's page
+  did not show whether this map is the authors' own or adapted from
+  another source, and the caption credits the paper.
+- **Source:** S3, read from the open-access page.
+
+### F25 · No source found for Vp in shaking tests of sandy clay
+
+- **Keywords:** Vp, sandy clay, prior work
+- A web search during the Bab I rewrite found nothing on Vp measured
+  during cyclic shaking of sandy clay or clayey sand. It was not a
+  Scopus or Google Scholar search (see Q6), so Bab I makes no "no one has
+  done this" claim. Bab I's sentence on Sun et al. and Gu et al. rests on
+  abstracts only (F15): how their samples were made is **unverified**.
 
 ## Open questions
 
