@@ -3,93 +3,133 @@
 
 \section{Latar Belakang}
 
-Penelitian sebelumnya di laboratorium yang sama menduga potensi likuefaksi
-tanah pasir jenuh dari kecepatan gelombang geser ($V_s$) yang diukur pada
-eksperimen meja getar, dengan medium pasir Ottawa \cite{Sopianti2025} dan
-pasir Garut \cite{Priatna2026}. Kedua penelitian tersebut hanya menguji
-pasir. Perilaku tanah berbutir halus di bawah beban siklik belum diteliti
-dengan alat yang sama.
+Gempa bumi dapat membuat tanah kehilangan kekuatannya. Hal ini terjadi pada
+gempa Palu--Donggala berkekuatan $M_w$ 7,5 pada 28 September 2018. Gempa ini
+memicu longsoran aliran (\textit{flowslide}) di Balaroa, Petobo, Jono Oge,
+dan Sibalaya Selatan. Gambar~\ref{fig:palu} menunjukkan lokasi keempat area
+tersebut, episentrum gempa, dan Sesar Palu--Koro. Ribuan orang meninggal atau
+hilang \cite{Upomo2023}. Di Petobo, tanah bergeser lebih dari 800 m dan
+menyapu area sekitar 1,64 km$^2$. Longsoran ini dipicu oleh likuefaksi
+tanah \cite{Upomo2023}.
 
-Tanah berbutir halus tidak selalu berperilaku seperti pasir.
-\cite{Boulanger2004} membedakan tanah yang berperilaku seperti pasir dan
-tanah yang berperilaku seperti lempung. Mereka menggunakan istilah
-likuefaksi untuk tanah jenis pertama dan istilah \textit{cyclic failure}
-untuk tanah jenis kedua. Batas antara keduanya ditentukan terutama oleh
-indeks plastisitas (PI): tanah dengan
-$\mathrm{PI} \ge 7$ dianggap berperilaku seperti lempung.
-\cite{Boulanger2006} kemudian menyebut kegagalan pada tanah jenis kedua
-sebagai pelunakan siklik (\textit{cyclic softening}).
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.62\textwidth]{palu-peta}
+  \caption[Lokasi longsoran aliran akibat gempa Palu--Donggala 2018]{Lokasi
+    daerah kajian: (a) Pulau Sulawesi dan (b) empat area longsoran aliran di
+    sekitar Teluk Palu, yaitu Balaroa, Petobo, Jono Oge, dan Sibalaya Selatan.
+    Sumber: Upomo et al. (2023), lisensi \textit{Creative Commons Attribution}
+    (CC BY).}
+  \label{fig:palu}
+\end{figure}
 
-Modulus geser tanah memenuhi $G = \rho V_s^2$, dengan $\rho$ massa jenis
-tanah. Karena itu, penurunan $V_s$ selama beban siklik menunjukkan besar
-kekakuan yang hilang.
-\cite{Idriss1978} menyatakan kekakuan lempung setelah sejumlah siklus
-sebagai fraksi dari kekakuan awalnya. \cite{Vucetic1991} menunjukkan bahwa
-tanah dengan indeks plastisitas lebih tinggi kehilangan kekakuan lebih
-sedikit di bawah beban siklik.
+Peristiwa ini menunjukkan bahwa respons tanah terhadap gempa bergantung pada
+jenis tanahnya. Tanah berbutir halus tidak selalu berperilaku seperti pasir.
+\cite{Boulanger2004} membagi tanah menjadi dua jenis, yaitu tanah yang
+berperilaku seperti pasir dan tanah yang berperilaku seperti lempung.
+Pembagian ini ditentukan oleh indeks plastisitas (PI). Tanah dengan
+$\mathrm{PI} \ge 7$ dianggap berperilaku seperti lempung. Kegagalan tanah
+jenis pertama disebut likuefaksi. Kegagalan tanah jenis kedua disebut
+pelunakan siklik (\textit{cyclic softening}) \cite{Boulanger2006}.
 
-Campuran lempung dan pasir sudah diuji di bawah beban siklik.
-\cite{Sun2024} menguji lempung dengan kadar pasir 0 hingga 75\% pada uji
-\textit{cyclic direct simple shear}, dan \cite{Gu2022} menguji pasir
-dengan kadar lempung 0 hingga 20\% pada uji meja getar \textit{centrifuge}. Kedua penelitian
-tersebut tidak mengukur $V_s$. Sebaliknya, perubahan $V_s$ selama
-penggetaran sudah diukur pada uji meja getar \textit{centrifuge}
-\cite{Lee2012,Ma2026}, tetapi hanya pada medium pasir. Pada uji
+Tanah yang mengandung lempung dan pasir sudah diuji di bawah beban siklik.
+\cite{Sun2024} menguji lempung dengan kadar pasir 0 hingga 75\%. Makin
+banyak pasirnya, makin cepat tanah melemah (tegangan efektif turun dan
+regangan bertambah). \cite{Gu2022} menguji pasir dengan kadar lempung 0
+hingga 20\%. Ketahanan terhadap likuefaksi naik ketika kadar lempung
+bertambah dari 0 ke 10\%, lalu turun ketika bertambah dari 10 ke 20\%.
+Jadi, perbandingan lempung dan pasir memengaruhi respons tanah. Lempung
+berpasir (\textit{sandy clay}) termasuk tanah jenis ini, yaitu tanah yang
+didominasi lempung dan mengandung pasir.
+
+Pelemahan tanah dapat diikuti dari kekakuannya. Kekakuan tanah berkaitan
+dengan kecepatan gelombang yang merambat di dalam tanah. Makin kaku tanah,
+makin cepat gelombang merambat. Jadi, bila kecepatan gelombang berubah
+selama beban siklik, kekakuan tanah ikut berubah. Hubungan ini dibahas pada
+Bab II. \cite{Idriss1978} menyatakan kekakuan lempung
+setelah sejumlah siklus sebagai fraksi dari kekakuan awalnya.
+\cite{Vucetic1991} menunjukkan bahwa tanah dengan PI lebih tinggi
+kehilangan kekakuan lebih sedikit.
+
+Kecepatan gelombang selama penggetaran sudah diukur pada uji meja getar
+\textit{centrifuge} \cite{Lee2012,Ma2026}, tetapi hanya pada pasir. Pada uji
 \cite{Ma2026}, sensor gelombang geser tidak dapat bekerja selama getaran
-kuat, sehingga $V_s$ baru dapat diukur setelah getaran berhenti.
+kuat, sehingga $V_s$ baru dapat diukur setelah getaran berhenti. Penelitian
+pada tanah yang mengandung lempung dan pasir di atas tidak mengukur $V_s$.
 
-Penelitian ini menggabungkan kedua sisi tersebut. Tanah lempung jenuh
-dengan beberapa kadar pasir digetarkan dengan meja getar yang sama dengan
-penelitian sebelumnya, dan $V_s$ diukur di antara blok siklus getaran.
-Dari pengukuran ini, penurunan kekakuan tanah dapat diikuti terhadap
-jumlah siklus dan dibandingkan antarkadar pasir.
+Di laboratorium yang sama, $V_s$ telah dipakai untuk menduga potensi
+likuefaksi tanah pasir jenuh pada meja getar. Mediumnya pasir Ottawa
+\cite{Sopianti2025} dan pasir Garut \cite{Priatna2026}. Penelitian pada pasir
+Garut memvariasikan densitas, ukuran butir, dan frekuensi guncangan. Hasilnya,
+makin tinggi densitas, makin besar $V_s$, dan pasir dengan butir lebih besar
+menghasilkan $V_s$ yang lebih tinggi. Kedua penelitian ini hanya menguji pasir. Perilaku tanah berbutir halus di bawah
+beban siklik belum diteliti dengan alat yang sama.
+
+Penelitian ini melengkapi penelitian sebelumnya. Tanah yang diuji adalah
+lempung berpasir jenuh, dengan meja getar yang sama, dan yang diukur adalah
+$V_p$. Densitas, ukuran butir, dan frekuensi getaran divariasikan, seperti
+pada penelitian pasir Garut \cite{Priatna2026}. Dengan cara ini, pengaruh
+ketiganya terhadap $V_p$ dan kekakuan tanah dapat dikaji.
 
 \section{Rumusan dan Batasan Masalah}
 
 Rumusan masalah penelitian ini adalah sebagai berikut.
 \begin{enumerate}
-  \item Bagaimana $V_s$ tanah lempung jenuh berubah seiring bertambahnya
-        jumlah siklus getaran?
-  \item Bagaimana kadar pasir memengaruhi besar dan laju penurunan
-        kekakuan geser, yang dinyatakan sebagai $(V_s/V_{s0})^2$?
+  \item Bagaimana pengaruh densitas tanah lempung berpasir jenuh terhadap
+        $V_p$ berdasarkan hasil pengujian laboratorium?
+  \item Bagaimana hubungan antara ukuran butir dan $V_p$ pada tanah lempung
+        berpasir jenuh?
+  \item Bagaimana pengaruh frekuensi getaran terhadap kekakuan tanah lempung
+        berpasir jenuh, yang dinyatakan sebagai $(V_p/V_{p0})^2$?
 \end{enumerate}
 
 Batasan masalah penelitian ini adalah sebagai berikut.
 \begin{enumerate}
-  \item Medium uji adalah tanah lempung jenuh yang dicampur pasir dengan
-        kadar 0, 20, dan 40\% massa.
-  \item Indeks plastisitas diukur pada tanah lempung melalui uji batas
-        Atterberg. Variabel yang diubah adalah kadar pasir, bukan indeks
-        plastisitas.
+  \item Medium uji dibatasi pada satu jenis tanah lempung berpasir
+        (\textit{sandy clay}) alami yang diambil dari satu lokasi dan tidak
+        dicampur secara manual. Indeks plastisitasnya diukur melalui uji
+        batas Atterberg dan tidak divariasikan.
+  \item Variasi pengujian dibatasi pada densitas, ukuran butir, dan frekuensi
+        getaran, dengan sampel dalam kondisi jenuh.
   \item Beban siklik diberikan oleh meja getar dan kotak uji yang digunakan
         pada penelitian sebelumnya \cite{Sopianti2025,Priatna2026}.
-  \item $V_s$ diukur dengan \textit{sonic viewer} di antara blok siklus,
+  \item Analisis kekakuan dibatasi pada gelombang P sebagai indikatornya.
+        $V_p$ diukur dengan \textit{sonic viewer} di antara blok siklus,
         tidak selama penggetaran berlangsung.
+  \item Pengujian berskala laboratorium, sehingga hasilnya menggambarkan
+        perilaku pada model eksperimen dan perlu penyesuaian bila dipakai
+        untuk kondisi lapangan. Penelitian ini tidak mensimulasikan kejadian
+        gempa yang sebenarnya.
 \end{enumerate}
 
 \section{Tujuan}
 
 Tujuan penelitian ini adalah sebagai berikut.
 \begin{enumerate}
-  \item Mengukur perubahan $V_s$ tanah lempung jenuh terhadap jumlah siklus
-        getaran.
-  \item Menentukan pengaruh kadar pasir terhadap besar dan laju penurunan
-        kekakuan geser tanah lempung.
+  \item Menentukan pengaruh densitas tanah lempung berpasir jenuh terhadap
+        $V_p$ berdasarkan hasil pengujian laboratorium.
+  \item Menentukan hubungan antara ukuran butir dan $V_p$ pada tanah lempung
+        berpasir jenuh.
+  \item Menentukan pengaruh frekuensi getaran terhadap kekakuan tanah lempung
+        berpasir jenuh sebagai dasar kajian potensi likuefaksi.
 \end{enumerate}
 
 \section{Metodologi}
 
-Penelitian ini dilakukan dalam lima tahap.
-\begin{enumerate}
-  \item Studi literatur tentang pelunakan siklik, perilaku campuran lempung
-        dan pasir, serta pengukuran $V_s$.
-  \item Pengujian sifat tanah lempung, termasuk batas Atterberg.
-  \item Penyiapan sampel jenuh untuk setiap kadar pasir.
-  \item Pengujian meja getar dengan pengukuran $V_s$ sebelum penggetaran dan
-        di antara blok siklus.
-  \item Pengolahan data menjadi rasio $(V_s/V_{s0})^2$ terhadap jumlah siklus,
-        lalu analisis pengaruh kadar pasir.
-\end{enumerate}
+Penelitian ini menggunakan pendekatan kuantitatif melalui eksperimen di
+laboratorium. Penelitian diawali dengan studi literatur tentang likuefaksi,
+perilaku tanah berbutir halus di bawah beban siklik, dan pengukuran $V_p$.
+Tanah yang diuji adalah lempung berpasir alami dari satu lokasi, yang tidak
+dicampur secara manual. Sifat tanah diuji lebih dahulu, termasuk ukuran butir
+dan batas Atterberg untuk memperoleh indeks plastisitas. Sampel kemudian
+disiapkan dalam kondisi jenuh dengan variasi densitas dan ukuran butir, lalu
+digetarkan pada meja getar dengan variasi frekuensi getaran. Kecepatan
+gelombang P ($V_p$) diukur dengan \textit{sonic viewer} dari jarak dan waktu
+rambat gelombang, sebelum penggetaran dan di antara blok siklus getaran.
+Data $V_p$ kemudian diolah menjadi rasio $(V_p/V_{p0})^2$ sebagai ukuran
+kekakuan tanah, dengan $V_{p0}$ kecepatan awal sebelum penggetaran. Dari data
+ini dikaji pengaruh densitas, ukuran butir, dan frekuensi getaran terhadap
+$V_p$ dan kekakuan tanah sebagai dasar kajian potensi likuefaksi.
 
 \section{Sistematika Penulisan}
 
@@ -98,12 +138,13 @@ Tugas akhir ini terdiri atas lima bab.
   \item[Bab I Pendahuluan] memuat latar belakang, rumusan dan batasan
         masalah, tujuan, metodologi, dan sistematika penulisan.
   \item[Bab II Tinjauan Pustaka] membahas perilaku tanah di bawah beban
-        siklik, pelunakan siklik, gelombang geser, dan hubungannya dengan
+        siklik, likuefaksi, gelombang tekan, dan hubungannya dengan
         kekakuan tanah.
   \item[Bab III Metodologi Penelitian] menjelaskan alat, bahan, penyiapan
         sampel, dan prosedur pengujian.
-  \item[Bab IV Hasil dan Analisis] menyajikan data $V_s$ dan analisis
-        penurunan kekakuan untuk setiap kadar pasir.
+  \item[Bab IV Hasil dan Analisis] menyajikan data $V_p$ dan analisis
+        kekakuan untuk setiap variasi densitas, ukuran butir, dan frekuensi
+        getaran.
   \item[Bab V Kesimpulan dan Saran] memuat kesimpulan penelitian dan saran
         untuk penelitian berikutnya.
 \end{description}

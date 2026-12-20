@@ -17,7 +17,7 @@ What the thesis studies and how it is framed.
 
 ### D2 · Frame the thesis as cyclic softening (pelunakan siklik)
 
-- **Date:** 2026-11-07 · **Status:** provisional, confirm with the supervisor
+- **Date:** 2026-11-07 · **Status:** replaced by D14
 - **Keywords:** cyclic softening, liquefaction, plasticity index
 - **What:** Use "pelunakan siklik" instead of "likuefaksi" in the working
   title and research question.
@@ -34,7 +34,7 @@ What the thesis studies and how it is framed.
 
 ### D8 · Research question: stiffness loss of clay against sand content
 
-- **Date:** 2026-12-03 · **Status:** provisional, confirm with the supervisor
+- **Date:** 2026-12-03 · **Status:** replaced by D12, D13
 - **Keywords:** cyclic softening, Vs, stiffness, cycles, plasticity index
 - **What:** Combine P1 and P2. Shake saturated clay mixed with 0, 20 and
   40% sand by mass. Read Vs between blocks of cycles and report the
@@ -56,6 +56,40 @@ What the thesis studies and how it is framed.
   or lab time runs short (C1). Three mixtures with repeats (P4) and
   consolidation (P5) take many weeks.
 
+### D12 · Vary density, grain size and frequency
+
+- **Date:** 2026-12-20 · **Status:** decided (the supervisor's answer)
+- **Keywords:** density, grain size, frequency, Vp, stiffness, sandy clay
+- **What:** The three variables are density, grain size and shaking
+  frequency, on saturated samples, the same three as S2's Garut study. The
+  stiffness ratio (Vp/Vp₀)² from D8 stays. Number of cycles is no longer a
+  variable. Bab I now has 3 research questions, 5 limits and 3 aims, close
+  to the shape of S2's Bab I, as the supervisor asked.
+- **Why:** The supervisor answered it directly. The thesis then differs from
+  S2 only in the soil (D11) and the wave (D13), which is what the
+  supervisor wanted.
+- **Considered:** Sand content as the variable (D8), dropped with the manual
+  mixing (D11). Blocks of cycles as the variable, dropped with it.
+- **Revisit if:** the supervisor changes the variables, or Q10 shows that
+  grain size cannot be varied on a natural soil.
+
+### D14 · Use "likuefaksi" for now
+
+- **Date:** 2026-12-20 · **Status:** provisional, waiting for Q5
+- **Keywords:** liquefaction, cyclic softening, plasticity index
+- **What:** Bab I and the title say "likuefaksi", not "pelunakan siklik".
+  The title is "Kajian Potensi Likuefaksi Tanah Berbasis Pengukuran
+  Kecepatan Gelombang P pada Eksperimen Laboratorium Menggunakan Medium
+  Lempung Berpasir", modelled on S2's title.
+- **Why:** The supervisor has not answered Q5, and told Arra to study
+  liquefaction. Arra chose to keep the word until the answer comes.
+- **Considered:** Keeping "pelunakan siklik" (D2). It is technically the
+  closer term for a clay-dominant soil: soil with PI ≥ 7 behaves like
+  clay, and its failure under cycles is cyclic softening (F13). But the
+  PI of our soil is not measured yet.
+- **Revisit if:** the supervisor answers Q5, or the Atterberg test gives
+  PI below 7 (the soil then behaves like sand and "likuefaksi" fits).
+
 ## Open questions
 
 ### Q1 · Thesis sentence
@@ -69,3 +103,5 @@ What the thesis studies and how it is framed.
 
 - **Keywords:** cyclic softening, liquefaction
 - Is "pelunakan siklik" acceptable in the title?
+- **Status:** still open. D14 uses "likuefaksi" meanwhile. Arra takes it to
+  the supervisor.

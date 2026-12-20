@@ -33,8 +33,11 @@ thesis text uses.
 | cyclic softening | pelunakan siklik | Clay losing stiffness and strength step by step under repeated shaking |
 | cycles | jumlah siklus | Number of back-and-forth shaking motions applied |
 | decimal separator | pemisah desimal | The mark between the whole and decimal part of a number: a comma in Indonesian (0,5), a point in English (0.5) |
+| density | densitas | Mass of soil per volume (kg/m³). One of the three variables (D12) |
 | drainage | drainase | Whether pore water can escape during shaking (drained) or not (undrained) |
 | filler phrase | frasa pengisi | A phrase that adds words but no meaning, e.g. "Hal ini menunjukkan bahwa" |
+| frequency | frekuensi getaran | How many back-and-forth motions the shaker table makes per second, in Hz |
+| grain size | ukuran butir | How coarse the soil grains are, found by sieving |
 | italics | huruf miring | Slanted type. In Indonesian text it marks foreign terms, e.g. *shear wave* |
 | KBBI | KBBI | Kamus Besar Bahasa Indonesia, the official dictionary. It decides the standard (baku) spelling |
 | liquefaction | likuefaksi | Saturated sand losing nearly all strength because pore water pressure rises and pushes grains apart |
@@ -42,7 +45,9 @@ thesis text uses.
 | pore water pressure | tekanan air pori | Pressure of the water between soil grains |
 | relative density | densitas relatif | How packed a soil is, between its loosest (0%) and densest (100%) state |
 | repeatability | pengulangan | Running the same test more than once to see how much results scatter |
+| sandy clay | lempung berpasir | Clay-dominant soil that also holds sand. Not the same as clayey sand (*pasir berlempung*), which is sand-dominant |
 | saturation | kejenuhan | How fully the spaces between grains are filled with water |
 | shaker table | meja getar | The table that shakes the sample to imitate an earthquake |
 | stiffness | kekakuan (modulus geser, G) | Resistance to shearing. G = ρVs², so stiffness follows Vs |
+| Vp | kecepatan gelombang tekan | Speed of the P-wave through the sample, from distance over travel time. Constrained modulus M = ρVp² |
 | Vs | kecepatan gelombang geser | Speed of the S-wave through the sample, from travel time over distance |

@@ -3,6 +3,26 @@
 The clay itself: where it comes from, what kind it is, and how samples are
 prepared.
 
+## Decisions
+
+### D11 · Test one natural sandy clay, no manual mixing
+
+- **Date:** 2026-12-20 · **Status:** decided (the supervisor's answer)
+- **Keywords:** sandy clay, plasticity index, Atterberg limits, soil
+- **What:** The test material is one natural soil, a *tanah lempung
+  berpasir* (sandy clay), used as it is. No sand is mixed in by hand. PI
+  comes from the Atterberg test and is not varied. This narrows D1.
+- **Why:** The supervisor said the sample is 100% soil, with no mixing,
+  and named it "lempung pasiran"; Arra confirmed sandy clay. The thesis
+  uses "lempung berpasir". Not "pasir berlempung" (clayey sand): that
+  is sand-dominant, a different soil. The Word example Arra was given
+  uses "pasir berlempung" but describes it as sandy clay, which mixes the
+  two up.
+- **Considered:** Mixing clay with 0, 20 and 40% sand (D8). Dropped on the
+  supervisor's word.
+- **Revisit if:** the Atterberg test gives PI below 7, so the soil is not
+  clay-like (F13, D14); or the supervisor renames the soil.
+
 ## Findings
 
 ### F19 · Garut sand is coarser than the Atterberg sieve
@@ -33,6 +53,13 @@ prepared.
   ad-hoc density scale in F7).
 
 ## Open questions
+
+### Q10 · How is grain size varied?
+
+- **Keywords:** grain size, sandy clay, soil
+- With a natural soil that is not mixed (D11), how is grain size varied:
+  sieving into fractions, or different batches? Bab I does not say yet.
+  Ask the supervisor.
 
 ### Q2 · Clay source
 
