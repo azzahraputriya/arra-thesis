@@ -15,5 +15,10 @@
     "**/arra/AGENTS.md",
     "**/arra/!(arra-thesis)/**/CLAUDE.md",
     "**/arra/!(arra-thesis)/**/AGENTS.md"
-  ]
+  ],
+  "permissions": {
+    "deny": [
+      "mcp__paper-search__download_scihub"
+    ]
+  }
 }
