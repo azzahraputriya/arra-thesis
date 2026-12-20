@@ -89,6 +89,28 @@ When an ARS skill produces thesis text, follow these rules over its defaults:
   (a unit, a name); never to silence a real spelling error. CI runs
   `make style` as its own check on every PR.
 
+## Finding papers
+
+The `paper-search` MCP server
+([openags/paper-search-mcp](https://github.com/openags/paper-search-mcp))
+searches paper databases directly. Use it first in every literature search,
+including ARS's search stages, and fall back to web search for what it
+misses. It is registered per machine, not in this repo (setup in
+`README.md`).
+
+- Prefer Crossref, OpenAlex, Semantic Scholar, arXiv and CORE for this
+  thesis. Skip the biomedical sources (PubMed, PMC, bioRxiv, medRxiv) unless
+  the topic needs them, and treat Google Scholar results as unreliable.
+- Its metadata can be wrong (e.g. a `1970-01-01` date when the year is
+  missing). Check every reference before it goes into
+  `thesis/references.bib`, with ARS's citation check.
+- Download only open-access copies, into `downloads/` (git ignores it).
+  Never commit a paper's PDF.
+- Don't use Sci-Hub. Never call `download_scihub`, and always pass
+  `use_scihub: false` to `download_with_fallback`, which otherwise tries
+  Sci-Hub by default. When a paper is paywalled, tell Arra, who can get it
+  through ITB's library access, and work from the abstract until then.
+
 ## Research trail
 
 `research/` records why the thesis is shaped the way it is: decisions,

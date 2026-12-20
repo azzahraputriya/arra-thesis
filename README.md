@@ -11,6 +11,16 @@ This repo uses `AGENTS.md` for agent instructions (`CLAUDE.md` points to it for 
 
 Check it works: run `/ars-plan` and describe the thesis.
 
+### Paper search
+
+Agents search paper databases through [paper-search-mcp](https://github.com/openags/paper-search-mcp). Set it up once per machine:
+
+1. Install [uv](https://docs.astral.sh/uv/), then run `uv tool install paper-search-mcp`.
+2. Register `paper-search-mcp` as an MCP server named `paper-search` for your agent. In T3 Code it is set for this project; in Claude Code, run `claude mcp add paper-search -- paper-search-mcp`.
+3. Optional: put a free Semantic Scholar key in `~/.config/paper-search-mcp/.env` as `PAPER_SEARCH_MCP_SEMANTIC_SCHOLAR_API_KEY=...` to avoid rate limits. Keys never go in this repo.
+
+Sci-Hub stays off; see `AGENTS.md`.
+
 ## Building the PDF
 
 1. Install Python 3 and [tectonic](https://tectonic-typesetting.github.io/en-US/install.html).
