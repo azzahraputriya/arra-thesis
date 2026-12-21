@@ -7,3 +7,8 @@ mm      # unit
 kg      # unit
 km      # unit
 ms      # unit: millisecond
+balaroa      # place name
+petobo      # place name
+jono      # place name (Jono Oge)
+oge      # place name (Jono Oge)
+upomo      # author name, in a figure source line
