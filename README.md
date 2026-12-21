@@ -25,7 +25,7 @@ Sci-Hub stays off; see `AGENTS.md`.
 
 1. Install Python 3 and [tectonic](https://tectonic-typesetting.github.io/en-US/install.html).
 2. Run `make`. The PDF is written to `build/main.pdf`.
-   `make` checks the writing rules first and stops if one is broken. CI runs the same check on every PR.
+   `make` checks the writing rules first and stops if one is broken. CI runs the same check on every push.
 3. Run `make style` to check spelling against KBBI, decimal commas and italics. If it lists words not checked yet, run `make kbbi` (needs internet) and commit `style/kbbi.tsv`.
 
 | Path | What goes there |
@@ -49,8 +49,8 @@ plain words: quote a sentence, or name a section or a topic.
 - "Tambahkan paragraf di Bab II tentang pengaruh frekuensi getaran."
 - "Buat subbab baru di Bab III tentang persiapan sampel."
 
-The agent handles the LaTeX, the checks and the PR. When you're happy with the
-changes, say so, and the agent opens a PR and merges it once its checks pass.
+The agent handles the LaTeX and the checks, and saves every piece of progress
+by committing and pushing it straight to `main`.
 Without T3 Code, run `make preview` and open http://127.0.0.1:8765/.
 
 This shortcut is only for small edits. Research, questions about the thesis's
@@ -72,4 +72,4 @@ ARS stops at every stage for your confirmation. You stay the author.
 
 ## How changes land
 
-Every change goes through a PR, one per piece of progress (a finding, a chapter plan, a draft section). PRs are squash-merged, so each one becomes a single commit on `main`. Details are in `AGENTS.md`.
+Every piece of progress (a finding, a chapter plan, a draft section) is committed and pushed straight to `main`, with no PR, so little is ever left unsaved. Details are in `AGENTS.md`.

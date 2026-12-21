@@ -41,11 +41,10 @@ Everything technical is your job.
   an ARS flow Arra started, and never skip one of its checkpoints. The
   shortcut only takes LaTeX and tooling off Arra's hands: in every flow,
   speak plainly and do the LaTeX and checks yourself.
-- **Saving:** every rule below (lint, style, KBBI, research trail, branch,
-  PR) still applies, and you do all of it. When Arra is happy with a batch of
-  changes, open the PR yourself, then tell Arra in one line what it records.
-  Once its checks pass, squash-merge it yourself: no one else works in this
-  repo, so Arra doesn't need to approve each merge.
+- **Saving:** every rule below (lint, style, KBBI, research trail) still
+  applies, and you do all of it. Save progress yourself, without waiting for
+  Arra: commit and push straight to `main` after every piece of progress (see
+  "How changes land"), then tell Arra in one line what it records.
 
 ## Writing in LaTeX
 
@@ -74,10 +73,10 @@ When an ARS skill produces thesis text, follow these rules over its defaults:
   the template wins.
 - Figures go in `thesis/figures/` as PDF, PNG or JPG (not EPS: tectonic
   can't read it). Use `\includegraphics{name}`, no folder prefix.
-- Run `make` after writing and fix every problem before opening the PR.
+- Run `make` after writing and fix every problem before committing.
   `make` runs `scripts/lint.py` first, which checks the rules above, and
   stops before compiling if any rule is broken. CI runs `make lint` (the
-  check plus its tests) on every PR. When a new writing rule is agreed, add
+  check plus its tests) on every push. When a new writing rule is agreed, add
   it to the linter with a test in `scripts/test_lint.py`.
 - Write in the agreed style (`research/writing.md`): decimal comma (`0,5`),
   KBBI standard spelling, and foreign terms in `\textit{}`. Run `make style`
@@ -88,7 +87,7 @@ When an ARS skill produces thesis text, follow these rules over its defaults:
   checked. Add
   a word KBBI lacks to `style/allow.txt` only when it is correct as written
   (a unit, a name); never to silence a real spelling error. CI runs
-  `make style` as its own check on every PR.
+  `make style` as its own check on every push.
 
 ## Finding papers
 
@@ -118,30 +117,32 @@ misses. It is registered per machine, not in this repo (setup in
 checked findings, proposals and open questions, one file per topic. Rules
 and the entry format are in `research/README.md`; topics and keywords are in
 `research/glossary.md`. When a session makes a choice or checks a fact that
-shapes the thesis, add an entry in the same PR. Only use glossary terms as
-topics or keywords; a new term goes into the glossary in that PR. Every
-such PR body includes a `Trail:` line naming each ID it touched, one by
-one (format in `research/README.md`). The squash commit keeps it, so git
-history is the changelog.
+shapes the thesis, add an entry in the same commit. Only use glossary terms
+as topics or keywords; a new term goes into the glossary in that commit.
+Every such commit message includes a `Trail:` line naming each ID it touched,
+one by one (format in `research/README.md`), so git history is the changelog.
 
 ## How changes land
 
-- Never commit to `main`. Every change goes through a PR. A GitHub ruleset
-  ("main via PR") blocks direct pushes, force pushes, and deleting `main`.
-- One PR = one piece of thesis progress: a finding, a chapter plan, a
-  literature pass, a draft section. Don't mix unrelated progress in one PR.
-- PRs merge by squash only (the repo allows nothing else). The PR title becomes
-  the commit title on `main`, so `git log` reads as a list of progress.
-- Titles use conventional commits with the thesis area as scope, e.g.
+- **Commit and push to `main` after every piece of progress.** No branch, no
+  PR: this keeps unsaved progress to a minimum. A piece of progress is a
+  finding, a chapter plan, a literature pass, a drafted or revised section,
+  or an edit Arra asked for. Don't batch several into one commit, and don't
+  end a turn with uncommitted or unpushed work.
+- Before each commit: `make` passes (lint, style, build). Then `git pull
+  --rebase origin main`, commit, `git push origin main`. Never force-push,
+  never rewrite or delete `main`.
+- Commit titles use conventional commits with the thesis area as scope, e.g.
   `feat(lit-review): map studies on X`, `docs(ch2): plan method chapter`,
-  `chore: update ARS plugin`.
-- PR bodies follow `.github/pull_request_template.md` (`gh pr create --body`
-  skips it, so fill it in yourself). Don't leave guidance text in the body:
-  the squash commit copies it into `git log`.
+  `chore: update ARS plugin`. `git log` reads as the list of progress.
+- Commit bodies carry the record a PR body used to hold:
   - **Found or decided:** what the thesis now knows or has chosen, in plain
     words. A reader of `git log` should get the progress from this alone.
   - **Changed:** which chapters, sections or trail files changed, at the
     level of "drafted Bab II.1–II.3", not a file list.
   - **Trail:** every `research/` ID touched, one by one, or `Trail: none`.
-  - **AI:** what AI did in this PR, or `none`. This is the record for the
+  - **AI:** what AI did in this commit, or `none`. This is the record for the
     thesis's AI-use statement later.
+- If a push is rejected (for example by a branch ruleset), say so plainly
+  and keep the commit locally. Don't work around it with a PR or another
+  branch unless Arra asks.
