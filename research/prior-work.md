@@ -34,6 +34,82 @@ The S1 and S2 PDFs are kept out of this repo on purpose. They are
 unpublished, and their usage page says copying needs the author's
 permission. Section and table numbers in this folder refer to those drafts.
 
+### S4 · Ishihara and Tsukamoto (2004), imperfectly saturated sands
+
+- **Keywords:** Vp, Vs, saturation, liquefaction
+- Kenji Ishihara and Yoshimichi Tsukamoto, "Cyclic strength of imperfectly
+  saturated sands and analysis of liquefaction", *Proc. Japan Acad., Ser. B*
+  80(8), 372–391, 2004, DOI 10.2183/pjab.80.372. Key `Ishihara2004`. Open
+  copy read in full (20 pages). The PDF prints no DOI; the DOI is from
+  Crossref. No licence statement seen, so no figure is reused (F34).
+
+### S5 · Astuto et al. (2023), Vp and degree of saturation
+
+- **Keywords:** Vp, saturation
+- Giuseppe Astuto, Fausto Molina-Gómez, Emilio Bilotta, António Viana da
+  Fonseca and Alessandro Flora, "Some remarks on the assessment of P-wave
+  velocity in laboratory tests for evaluating the degree of saturation",
+  *Acta Geotechnica* 18, 777–790, DOI 10.1007/s11440-022-01610-9. Online
+  6 July 2022, volume 2023, so key `Astuto2023`. Read in full. CC BY 4.0.
+
+### S6 · Cordeiro et al. (2022), alluvial sand, full and partial saturation
+
+- **Keywords:** Vp, saturation, liquefaction
+- Diana Cordeiro, Fausto Molina-Gómez, Cristiana Ferreira, Sara Rios and
+  António Viana da Fonseca, "Cyclic liquefaction resistance of an alluvial
+  natural sand: a comparison between fully and partially saturated
+  conditions", *Geotechnics* 2(1), 1–13, DOI 10.3390/geotechnics2010001.
+  Key `Cordeiro2022`. Read in full. CC BY 4.0.
+
+### S7 · Molina-Gómez et al. (2024), saturation by bender elements
+
+- **Keywords:** Vp, saturation
+- F. Molina-Gómez, A. Viana da Fonseca, C. Ferreira and G. Cascante,
+  "Assessment of the degree of saturation in sands by bender element
+  testing", Proc. XVIII ECSMGE, pp. 674–678, 2024, DOI
+  10.1201/9781003431749-108. Key `MolinaGomez2024`. Read in full (5 pages).
+  CC BY-NC-ND 4.0, so no figure is reused (F34).
+
+### S8 · Menq (2003), sandy and gravelly soils
+
+- **Keywords:** Vp, density, grain size
+- Farn-Yuh Menq, *Dynamic Properties of Sandy and Gravelly Soils*, PhD
+  thesis, The University of Texas at Austin, 2003. Key `Menq2003`. Read in
+  parts (390 pages). Copy came from the Internet Archive because the
+  repository answered 403.
+
+### S9 · Nong et al. (2020), loading frequency
+
+- **Keywords:** frequency, liquefaction
+- Zhenzhen Nong, Sung-Sik Park, Sueng-Won Jeong and Dong-Eun Lee, "Effect of
+  cyclic loading frequency on liquefaction prediction of sand", *Applied
+  Sciences* 10(13), 4502, DOI 10.3390/app10134502. Key `Nong2020`. Read in
+  full. CC BY 4.0.
+
+### S10 · Polito and Martin (2025), plasticity and cyclic mobility
+
+- **Keywords:** plasticity index, liquefaction, cyclic softening
+- Carmine P. Polito and James R. Martin, "Plasticity, flow liquefaction, and
+  cyclic mobility in liquefiable soils with low to moderate plasticity",
+  *CivilEng* 6(2), 31, DOI 10.3390/civileng6020031. Key `Polito2025`. The
+  year is 2025 (an earlier note said 2026). Read in full. CC BY 4.0.
+
+### S11 · Dash and Sitharam (2016), loading frequency (abstract only)
+
+- **Keywords:** frequency, liquefaction
+- H. K. Dash and T. G. Sitharam, "Effect of frequency of cyclic loading on
+  liquefaction and dynamic properties of saturated sand", *Int. J.
+  Geotechnical Engineering* 10(5), 487–492, DOI
+  10.1080/19386362.2016.1171951. Key `Dash2016`. **Abstract only**: the
+  full text is not open.
+
+### S12 · Mantegh (2006), mine tailings
+
+- **Keywords:** Vp, Vs, saturation
+- Afshin Mantegh, *Evaluation of liquefaction potential of mine tailings
+  using elastic wave velocity*, PhD thesis, McGill University, 2006. Key
+  `Mantegh2006`. Read in parts.
+
 ## Findings
 
 ### F13 · Plasticity index 7 separates sand-like from clay-like soil
@@ -127,6 +203,54 @@ permission. Section and table numbers in this folder refer to those drafts.
   Scopus or Google Scholar search (see Q6), so Bab I makes no "no one has
   done this" claim. Bab I's sentence on Sun et al. and Gu et al. rests on
   abstracts only (F15): how their samples were made is **unverified**.
+
+### F30 · Constrained modulus M = ρVp², and what raises it
+
+- **Keywords:** Vp, density, grain size, stiffness
+- M = ρVp² (S8, Ch. 1 p. 1, Eq. 1.3; also §3.2.1). Gmax, Emax and Mmax rise
+  as void ratio falls and as D50 rises (pp. 181–182, 226–227, 238). The
+  soils are non-plastic and mostly dry. Bab II says so and does not carry
+  the trend over to saturated sandy clay.
+- **Source:** S8, read in parts.
+
+### F32 · Plasticity decides flow liquefaction against cyclic mobility
+
+- **Keywords:** plasticity index, liquefaction, cyclic softening
+- 42 cyclic triaxial tests on Yatesville sand with 0–37% fines (silt,
+  kaolinite, bentonite), Dr 23–30%. PI = 0 gave flow liquefaction. PI of
+  about 7 or more gave cyclic mobility. Plasticity mattered more than fines
+  content (p. 18). All mixes are sand-dominated.
+- **Cautions:** the abstract says "LL>20% and PI≥7", but the body and
+  Table 5 show PI of about 7 is the discriminator, so Bab II says PI.
+  Frequency is not stated, and some tables are internally inconsistent.
+- **Source:** S10, read in full.
+
+### F33 · Literature pass of 2026-12-21: Vp between shaking blocks
+
+- **Keywords:** Vp, saturation, sandy clay, prior work
+- OpenAlex and Crossref, five queries on Vp during or between cyclic
+  loading of saturated sand or clayey sand, plus Semantic Scholar (two
+  queries returned nothing, probably rate-limited). No study measured Vp
+  between blocks of cycles in saturated sandy clay or sand. S4 measured Vp
+  only at the start of its cyclic tests. This is not a Scopus or Google
+  Scholar search, so Bab II says "not found in OpenAlex and Crossref" and
+  warns that it needs a recheck (Q6).
+- **Leads not read, so not cited:** Ciancimino et al. 2024 (*Geomech.
+  Energy Environ.*, DOI 10.1016/j.gete.2024.100562; the abstract says
+  destructuring of a stiff clay lowers Vp and Vs; full text blocked with 403,
+  and Arra could save the PDF from the Politecnico di Torino repository);
+  Baki et al. 2023 (*Soils and Foundations* 63(6), 101400; abstract only).
+- **Source:** searches by the assistant on 2026-12-21.
+
+### F34 · Which source figures Bab II may reuse
+
+- **Keywords:** citation
+- Reused with the credit line "lisensi CC BY": S5 Fig. 22, S6 Fig. 6, S9
+  Fig. 8, S10 Fig. 7. Each licence text was seen in the PDF. Not reused:
+  S7 (CC BY-NC-ND), S4 (no licence seen), and the three PhD theses (S8, S12
+  and Mortezaie 2012; copyright of their authors). Figures are crops of the
+  published figure, with no change.
+- **Source:** the licence statements in S4–S7, S9, S10.
 
 ## Open questions
 

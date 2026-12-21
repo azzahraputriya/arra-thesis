@@ -35,6 +35,26 @@ cycles, and whether water can drain.
   If so, this switch does not carry over to clay.
 - **Source:** S1 IV.2.
 
+### F31 · The effect of frequency on resistance is not uniform
+
+- **Keywords:** frequency, liquefaction, cyclic softening
+- Nong (S9): clean Nakdong sand, cyclic direct simple shear, 0,05–1 Hz,
+  Dr 40 and 80%. Resistance rises with frequency (Table 3; loose sand
+  +9,6/12/15% from 0,05 to 1 Hz at 50/100/200 kPa; dense sand +19/11%
+  from 0,05 to 0,5 Hz at 100/200 kPa). Reason given: plastic strain builds
+  up faster at low frequency (p. 12). **Mismatch:** the abstract's
+  percentages (15% and 19%, "0,1 to 0,5 or 1 Hz") do not fit Table 3, so
+  Bab II quotes the table. The conclusion calls the tests "clean, dry"
+  elsewhere "undrained", so Bab II does not say saturated.
+- Dash (S11, abstract only): higher frequency gave faster pore pressure
+  build-up and lower resistance. This is the opposite of Nong.
+- Mortezaie 2012 (`Mortezaie2012`, Ch. 4): kaolinite, PI 28, simple shear,
+  0,001–0,1 Hz. Degradation is larger at higher frequency (p. 60), rising
+  20–50% per tenfold increase (p. 61), and pore pressure is higher at lower
+  frequency (p. 59).
+- All are element tests on sand or kaolinite, none on a shaker table.
+- **Source:** S9, S11, `Mortezaie2012`.
+
 ## Proposals
 
 ### P6 · Vary amplitude and frequency independently

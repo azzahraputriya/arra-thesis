@@ -7,7 +7,7 @@ trusted.
 
 ### D13 · Measure Vp, the P-wave velocity
 
-- **Date:** 2026-12-20 · **Status:** provisional, waiting for Q9
+- **Date:** 2026-12-20 · **Status:** provisional, waiting for Q9 (the supervisor named the P-wave: D15)
 - **Keywords:** Vp, stiffness, saturation
 - **What:** The wave is the P-wave. Vp is distance over travel time, read
   with the sonic viewer before shaking and between blocks of cycles. The
@@ -105,6 +105,64 @@ trusted.
 - **Source:** **unverified.** From general knowledge and search snippets
   (Vp is very sensitive to saturation). No source was read in full. To
   check in the literature pass.
+- **Status:** checked in F26 (the water part) and F29 (the open part).
+
+### F26 · In saturated soil, Vp follows the water (F24 checked)
+
+- **Keywords:** Vp, saturation, stiffness
+- Vp rises steeply with saturation: about 500 m/s at B = 0 to about
+  1.700 m/s at B = 0,95 in Toyoura sand, while Vs stays at 216 m/s. Water
+  alone is 1.492 m/s at 20 °C, and fully saturated soil is only 10–15%
+  faster than water (S4, p. 382). Full saturation needs B > 0,97 and
+  Vp > 1.480 m/s together; Vp was 1.512–1.570 m/s at B 0,97–0,98 (S6,
+  p. 6, Table 4). "The P-wave propagation is controlled by the fluid
+  instead of the contacts in the granular medium" (S7, p. 676). The
+  skeleton matters below about Sr = 95% (S5, p. 788).
+- **Status:** F24 is now verified for the part about water. It is not
+  verified for the part that matters most: whether Vp still shows skeleton
+  softening (F29).
+- **Source:** S4, S5, S6, S7, read in full.
+
+### F27 · A first-arrival Vp can be wrong in partly saturated soil
+
+- **Keywords:** Vp, saturation
+- In S5's bender element tests, picking the first arrival in the time
+  domain gave Vp 1.400–1.500 m/s at B ≈ 0,70. S5 calls this "not
+  realistic": the first wave front travels through the water. A
+  frequency-domain correction gave 545–632 m/s (pp. 782–784). S5 also
+  rejected cross-correlation (p. 778).
+- **Source:** S5, read in full. Sand with bender elements, not our rig.
+
+### F28 · S2's rig records the P-wave first arrival
+
+- **Keywords:** Vp, Vs, saturation, prior work
+- S2's draft says the receiver signal has the P-wave first and then the
+  S-wave. It picks the P arrival time (tp) on the oscilloscope as the first
+  consistent change in amplitude (Bab IV.2), in dry, saturated and
+  shaken conditions. It reports Vs only, and no Vp values. So the rig's
+  receiver sees the P arrival. A clean Vp in saturated sandy clay is not
+  shown, and we do not know whether the transmitter is tuned for P.
+- **Status:** partly answers Q9(c): the P arrival is recorded.
+  **Unverified:** whether Vp from it is reliable (F27).
+- **Source:** S2, Bab III.3.1 and IV.1–IV.2, read in the draft PDF Arra
+  shared on 2026-12-21.
+
+### F29 · Inference: the skeleton adds only about 2% to a saturated Vp²
+
+- **Keywords:** Vp, saturation, stiffness
+- **Inference, not a source claim.** S5's Eq. 5 with B = 1/(1+nKb/Kf) is the
+  Gassmann form: ρVp² = 4G/3 + Kb + Kf/n. With S5's values (n = 0,41,
+  G0 = 29,4 MPa, Kb,0 = 82 MPa) and Kf = ρwVw² ≈ 2,23 GPa, the fluid term
+  Kf/n is about 5,4 GPa and the skeleton terms 0,12 GPa, about 2% of the
+  total. The same numbers give Vp ≈ 1.680 m/s, close to the 1.700 m/s of
+  S4. If the skeleton lost half its stiffness, Vp² would fall by about
+  1% and Vp by about 0,5% (about 9 m/s). Small-strain values and
+  ρs = 2.650 kg/m³ are assumed. The thesis's own soil will differ.
+- **Why it matters:** the ratio (Vp/Vp₀)² would barely move when the
+  skeleton softens, but would move with saturation or gas. No source read
+  tested Vp after the skeleton softened (S4 measured Vp only at the start
+  of the cyclic tests, p. 384). Bab II says this in subbab 2.3.
+- **Source:** S5 Eq. 5 and Tables 4–5, S4 p. 382. Arithmetic is ours.
 
 ## Proposals
 
@@ -120,6 +178,15 @@ trusted.
 - **Keywords:** repeatability
 - Run each condition at least 3 times and report error bars (F7).
 
+### P7 · Read Vs next to Vp
+
+- **Keywords:** Vp, Vs, saturation, stiffness
+- Vs ignores the pore water (F26) and the rig already records the S arrival
+  (S1, S2, F28). Reading both would let Vs carry the stiffness and Vp carry
+  the saturation, which is how the sources use them. Bab II already holds
+  Vs as the comparison (D16).
+- **Status:** not chosen. Needs the supervisor (Q11).
+
 ## Open questions
 
 ### Q9 · Is the P-wave suitable for saturated soil?
@@ -129,6 +196,7 @@ trusted.
   saturated sandy clay? (b) Why P? Bab I gives no reason yet, and one
   sentence is waiting for the answer. (c) Can the rig send P-waves?
   (d) Is Vp still read between blocks of cycles, as Bab I now says?
+- **Status:** partly answered by F26 and F28. The rest moved to Q11.
 
 ### Q8 · Does pore pressure drain while Vs is read?
 
@@ -138,3 +206,14 @@ trusted.
   the loss of stiffness. This matters most for the 40% sand mixture. How
   long the pause lasts, and whether pore pressure can be logged (P3), is
   for Bab III.
+
+### Q11 · Does Vp show stiffness loss in a saturated sample?
+
+- **Keywords:** Vp, Vs, saturation, stiffness
+- Take F26 and F29 to the supervisor: (a) in a saturated sample Vp is set
+  by the water and the skeleton adds about 2% (inference). Does the thesis
+  keep (Vp/Vp₀)² as the stiffness ratio, add Vs as well (P7), or use Vp
+  as a saturation check? (b) May Bab II cite S2 for the basics of P and S
+  waves, or must it stand alone? Bab II is written with S2 cited (D16).
+- **Status:** open. Arra takes it to the supervisor. It carries the part
+  of Q9 that F26 did not settle.

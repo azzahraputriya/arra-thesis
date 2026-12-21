@@ -75,7 +75,7 @@ What the thesis studies and how it is framed.
 
 ### D14 · Use "likuefaksi" for now
 
-- **Date:** 2026-12-20 · **Status:** provisional, waiting for Q5
+- **Date:** 2026-12-20 · **Status:** decided, confirmed by D15
 - **Keywords:** liquefaction, cyclic softening, plasticity index
 - **What:** Bab I and the title say "likuefaksi", not "pelunakan siklik".
   The title is "Kajian Potensi Likuefaksi Tanah Berbasis Pengukuran
@@ -90,6 +90,37 @@ What the thesis studies and how it is framed.
 - **Revisit if:** the supervisor answers Q5, or the Atterberg test gives
   PI below 7 (the soil then behaves like sand and "likuefaksi" fits).
 
+### D15 · The supervisor wants the P-wave and "likuefaksi"
+
+- **Date:** 2026-12-21 · **Status:** decided (Arra's report, not in writing)
+- **Keywords:** Vp, liquefaction
+- **What:** Arra reports that her supervisor said to use the P-wave and the
+  word "likuefaksi". This confirms D13 on the wave and D14 on the term.
+  D13 stays provisional because Q9 is still open, and Q11 is the new
+  question to the supervisor.
+- **Why:** Told by Arra on 2026-12-21. **Unverified:** nothing in writing,
+  and no reason for the P-wave was given.
+- **Revisit if:** the supervisor's answer to Q11 changes the wave.
+
+### D16 · Bab II is written around Vp, with Vs as the comparison
+
+- **Date:** 2026-12-21 · **Status:** decided
+- **Keywords:** Vp, Vs, saturation, stiffness, citation
+- **What:** Bab II replaces Vs by Vp (M = ρVp², F30). Vs stays as one
+  subbab for comparison, because Vs ignores the pore water and Vp does not
+  (F26). Basic wave theory, effective stress and the liquefaction mechanism
+  are not repeated: Bab II cites S2 for them. Subbab 2.3 says openly that
+  no source tested Vp after a saturated skeleton softened (F29), and calls
+  (Vp/Vp₀)² an assumption the data must test.
+- **Why:** Arra's go-ahead on 2026-12-21, after the outline. S2 already
+  covers the basics (read in full: its Bab II.1 to II.3). F26 and F29 are
+  why the caveat stays in the text.
+- **Considered:** Hiding the caveat until Bab IV. Rejected: an examiner who
+  knows F26 would raise it, and a literature review should state it.
+  Repeating the basics from S2. Rejected: Arra and the supervisor have not
+  said it is needed (Q11 asks).
+- **Revisit if:** the supervisor wants the basics inside Bab II.
+
 ## Open questions
 
 ### Q1 · Thesis sentence
@@ -103,5 +134,4 @@ What the thesis studies and how it is framed.
 
 - **Keywords:** cyclic softening, liquefaction
 - Is "pelunakan siklik" acceptable in the title?
-- **Status:** still open. D14 uses "likuefaksi" meanwhile. Arra takes it to
-  the supervisor.
+- **Status:** answered by D15 (the supervisor said "likuefaksi").
