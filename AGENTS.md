@@ -129,6 +129,10 @@ one by one (format in `research/README.md`), so git history is the changelog.
   finding, a chapter plan, a literature pass, a drafted or revised section,
   or an edit Arra asked for. Don't batch several into one commit, and don't
   end a turn with uncommitted or unpushed work.
+- Stay on `main`, and keep local `main` identical to `origin/main`: run `git fetch`
+  and `git pull --ff-only origin main` at the start of every session and before
+  every commit, and check after each push that `git status -sb` shows no ahead
+  or behind count. Don't leave work on other branches.
 - Before each commit: `make` passes (lint, style, build). Then `git pull
   --rebase origin main`, commit, `git push origin main`. Never force-push,
   never rewrite or delete `main`.
