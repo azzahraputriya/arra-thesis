@@ -9,7 +9,7 @@ kekakuan tanah yang dinyatakan dengan $V_p$, perilaku $V_p$ pada tanah jenuh,
 perilaku tanah berbutir halus di bawah beban siklik, serta pengaruh
 densitas, ukuran butir, dan frekuensi getaran.
 
-\section{Gelombang P dan Kekakuan Tanah}
+\section{Gelombang P}
 
 \subsection{Kecepatan Gelombang P dan Modulus Terkekang}
 
@@ -64,6 +64,59 @@ sama menjadi 545 sampai 632~m/s \cite{Astuto2023}. Jadi, angka $V_p$
 bergantung pada cara menentukan waktu tiba, dan cara itu harus
 dinyatakan dengan jelas.
 
+\subsection{Pengaruh Kejenuhan pada Kecepatan Gelombang P}
+\label{sec:vp-jenuh}
+
+Gelombang P merambat melalui rangka tanah dan melalui air pori
+\cite{Mantegh2006}, sehingga $V_p$ sangat bergantung pada kejenuhan. Pada
+pasir Toyoura yang diuji pada alat triaksial, $V_p$ naik dari sekitar
+500~m/s pada $B = 0$ menjadi sekitar 1.700~m/s pada $B = 0{,}95$
+\cite{Ishihara2004}. Pada pasir silika, $V_p$ naik dari 386~m/s ($B = 0{,}204$)
+menjadi 1.509~m/s ($B = 0{,}988$) \cite{Astuto2023}.
+Kenaikan ini paling curam di dekat kejenuhan penuh
+\cite{Astuto2023,Cordeiro2022}.
+
+Penyebabnya adalah kompresibilitas fluida pori. \cite{Astuto2023} memakai
+model dua fase: $V_p$ ditentukan oleh modulus geser maksimum $G_0$ dan modulus
+bulk rangka tanah $K_{b,0}$ pada regangan kecil, serta oleh porositas, massa
+jenis butir, dan massa jenis fluida pori. Pengaruh fluida pori masuk lewat
+koefisien Skempton $B = \Delta u / \Delta\sigma$, yaitu perbandingan kenaikan
+tekanan air pori terhadap kenaikan tegangan total saat pembebanan tanpa
+drainase. Pada model ini, $K_{b,0}$ dibagi dengan $(1 - B)$, sehingga $V_p$
+naik tajam ketika $B$ mendekati satu. Rangka tanah tetap ikut menentukan
+$V_p$ lewat $G_0$ dan $K_{b,0}$.
+
+\begingroup\emergencystretch=2em
+Pada tanah yang benar-benar jenuh, $V_p$ mendekati kecepatan di air, yaitu
+1.492~m/s pada suhu 20~$^{\circ}$C. Pada tanah jenuh penuh, $V_p$ hanya
+10 sampai 15\% lebih cepat daripada di air \cite{Ishihara2004}.
+Menurut \cite{Cordeiro2022}, tanah jenuh penuh bila $B$ lebih dari 0,97 dan
+sekaligus $V_p$ lebih dari 1.480~m/s. Pada uji mereka, $V_p$ berkisar
+1.512 sampai 1.570~m/s pada $B$ sebesar 0,97 sampai 0,98.
+\cite{MolinaGomez2024} menyimpulkan bahwa pada tanah jenuh, perambatan
+gelombang P dikendalikan oleh fluida, bukan oleh kontak antarbutir. Rangka
+tanah baru berpengaruh nyata pada $V_p$ bila derajat kejenuhan di bawah
+sekitar 95\% \cite{Astuto2023}.
+\par\endgroup
+
+Sumber-sumber ini memakai $V_p$ untuk menilai derajat kejenuhan
+\cite{Astuto2023,Cordeiro2022,MolinaGomez2024}, sedangkan kekakuan rangka
+tanah diikuti dengan $V_s$ \cite{Ishihara2004}. \cite{Ishihara2004} mengukur
+$V_p$ hanya pada awal uji siklik, bukan selama atau sesudah pembebanan siklik.
+Dari sumber yang dibaca, tidak ada penelitian yang menguji $V_p$ setelah rangka
+tanah jenuh melunak. Konsekuensinya ada dua bagi penelitian ini.
+\begin{enumerate}
+  \item Perubahan $V_p$ di antara blok siklus dapat berasal dari perubahan
+        kejenuhan, misalnya karena gelembung gas, dan tidak hanya dari
+        perubahan kekakuan.
+  \item Karena $V_p$ tanah jenuh hanya sedikit di atas kecepatan di air,
+        perubahan kekakuan rangka kemungkinan hanya sedikit mengubah $V_p$.
+        Apakah $(V_p/V_{p0})^2$ pada Persamaan~\eqref{eq:rasio-kekakuan}
+        mengikuti penurunan kekakuan rangka pada tanah jenuh belum dapat
+        dipastikan dari literatur. Hal ini diperlakukan sebagai asumsi yang
+        diuji oleh data penelitian ini.
+\end{enumerate}
+
 \section{Gelombang S sebagai Pembanding}
 
 Gelombang S dibahas di sini sebagai pembanding bagi $V_p$. Kecepatan
@@ -112,6 +165,35 @@ Tabel~\ref{tab:vp-vs}.
   \end{tabularx}
 \end{table}
 
+Gerak partikel pada kedua gelombang digambarkan pada
+Gambar~\ref{fig:gerak-partikel-a}. Gambar~\ref{fig:gerak-partikel-b} adalah
+pilihan lain untuk gambar yang sama; salah satunya akan dihapus.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{gerak-partikel-pilihan-a}
+  \caption[Gerak partikel pada gelombang P dan gelombang S (pilihan A)]{Gerak
+    partikel pada (a) gelombang P dan (b) gelombang S. Titik adalah partikel
+    medium, dan garis abu-abu adalah posisi awalnya. Gelombang P menggeser
+    partikel searah rambatan sehingga terbentuk daerah kompresi dan rarefaksi.
+    Gelombang S menggeser partikel tegak lurus rambatan. Sumber: gambar
+    penulis, berdasarkan Priatna (2026). \textbf{[Pilihan A]}}
+  \label{fig:gerak-partikel-a}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.9\textwidth]{gerak-partikel-pilihan-b}
+  \caption[Gerak partikel pada gelombang P dan gelombang S (pilihan B)]{Kisi
+    yang menggambarkan partikel medium pada (a) gelombang P, yang merapatkan
+    dan merenggangkan kisi searah rambatan, dan (b) gelombang S, yang
+    menggeser kisi tegak lurus rambatan. Sumber: Christophe Dang Ngoc Chan
+    (2006), lisensi \textit{Creative Commons Attribution-ShareAlike} versi 3
+    (CC BY-SA); satu bingkai dari tiap animasi, dipotong, diperbesar, dan
+    diberi label oleh penulis. \textbf{[Pilihan B]}}
+  \label{fig:gerak-partikel-b}
+\end{figure}
+
 Perbedaan ini memengaruhi pilihan gelombang untuk mengikuti kekakuan.
 Pada tailing tambang yang diuji dengan triaksial
 \textit{consolidated undrained}, $V_s$ lebih sesuai daripada $V_p$ dengan
@@ -126,102 +208,19 @@ internasional dan menjadi sumber perbedaan utama antarlaboratorium. Waktu tiba
 dapat ditentukan pada domain waktu, dengan korelasi silang, atau pada domain
 frekuensi \cite{Yamashita2009}.
 
-\section{Gelombang P pada Tanah Jenuh}
-\label{sec:vp-jenuh}
-
-Gelombang P merambat melalui rangka tanah dan melalui air pori
-\cite{Mantegh2006}, sehingga $V_p$ sangat bergantung pada kejenuhan. Pada
-pasir Toyoura yang diuji pada alat triaksial, $V_p$ naik dari sekitar
-500~m/s pada $B = 0$ menjadi sekitar 1.700~m/s pada $B = 0{,}95$
-\cite{Ishihara2004}. Pada pasir silika, $V_p$ naik dari 386~m/s ($B = 0{,}204$)
-menjadi 1.509~m/s ($B = 0{,}988$) \cite{Astuto2023}.
-Gambar~\ref{fig:vp-b} dan Gambar~\ref{fig:vp-sr} menunjukkan bahwa kenaikan
-$V_p$ sangat curam di dekat kejenuhan penuh.
-
-\begin{figure}[htbp]
-  \centering
-  \includegraphics[width=0.8\textwidth]{cordeiro-vp-b}
-  \caption[Hubungan nilai $B$ dan $V_p$ pada pasir aluvial alami]{Hubungan
-    nilai $B$ dan $V_p$ pada enam uji triaksial pasir aluvial alami.
-    Garis adalah model teoretis Yang (2002). Sumber: Cordeiro \textit{et al.} (2022), lisensi
-    \textit{Creative Commons Attribution} (CC BY).}
-  \label{fig:vp-b}
-\end{figure}
-
-\begin{figure}[htbp]
-  \centering
-  \includegraphics[width=0.72\textwidth]{astuto-vp-sr}
-  \caption[Hubungan $V_p$ dan derajat kejenuhan]{Hubungan $V_p$ dan derajat
-    kejenuhan $S_r$ pada dua uji triaksial (Tx1 dan Tx2) pasir silika bersih.
-    Garis putus-putus adalah hasil pencocokan. Sumber: Astuto \textit{et al.} (2023),
-    lisensi \textit{Creative Commons Attribution} (CC BY).}
-  \label{fig:vp-sr}
-\end{figure}
-
-Penyebabnya adalah kompresibilitas fluida pori. Dengan model dua fase,
-\cite{Astuto2023} menyatakan
-\begin{equation}
-  V_p = \left[ \frac{\tfrac{4}{3}G_0 + \dfrac{K_{b,0}}{1 - B}}
-                    {(1 - n)\rho_s + n\rho_f} \right]^{1/2},
-  \label{eq:vp-b}
-\end{equation}
-dengan $G_0$ modulus geser maksimum, $K_{b,0}$ modulus bulk rangka tanah pada
-regangan kecil, $n$ porositas, $\rho_s$ massa jenis butir, dan $\rho_f$ massa
-jenis fluida pori. $B = \Delta u / \Delta\sigma$ adalah koefisien Skempton,
-yaitu perbandingan kenaikan tekanan air pori terhadap kenaikan tegangan total
-saat pembebanan tanpa drainase \cite{Astuto2023}. Rangka tanah ikut
-menentukan $V_p$ lewat $G_0$ dan $K_{b,0}$, tetapi $B$ yang mewakili
-kompresibilitas fluida pori masuk pada pembilang, sehingga $V_p$ naik tajam
-ketika $B$ mendekati satu.
-
-\begingroup\emergencystretch=2em
-Pada tanah yang benar-benar jenuh, $V_p$ mendekati kecepatan di air, yaitu
-1.492~m/s pada suhu 20~$^{\circ}$C. Pada tanah jenuh penuh, $V_p$ hanya
-10 sampai 15\% lebih cepat daripada di air \cite{Ishihara2004}.
-Menurut \cite{Cordeiro2022}, tanah jenuh penuh bila $B$ lebih dari 0,97 dan
-sekaligus $V_p$ lebih dari 1.480~m/s. Pada uji mereka, $V_p$ berkisar
-1.512 sampai 1.570~m/s pada $B$ sebesar 0,97 sampai 0,98.
-\cite{MolinaGomez2024} menyimpulkan bahwa pada tanah jenuh, perambatan
-gelombang P dikendalikan oleh fluida, bukan oleh kontak antarbutir. Rangka
-tanah baru berpengaruh nyata pada $V_p$ bila derajat kejenuhan di bawah
-sekitar 95\% \cite{Astuto2023}.
-\par\endgroup
-
-Sumber-sumber ini memakai $V_p$ untuk menilai derajat kejenuhan
-\cite{Astuto2023,Cordeiro2022,MolinaGomez2024}, sedangkan kekakuan rangka
-tanah diikuti dengan $V_s$ \cite{Ishihara2004}. \cite{Ishihara2004} mengukur
-$V_p$ hanya pada awal uji siklik, bukan selama atau sesudah pembebanan siklik.
-Dari sumber yang dibaca, tidak ada penelitian yang menguji $V_p$ setelah rangka
-tanah jenuh melunak. Konsekuensinya ada dua bagi penelitian ini.
-\begin{enumerate}
-  \item Perubahan $V_p$ di antara blok siklus dapat berasal dari perubahan
-        kejenuhan, misalnya karena gelembung gas, dan tidak hanya dari
-        perubahan kekakuan.
-  \item Karena $V_p$ tanah jenuh hanya sedikit di atas kecepatan di air,
-        perubahan kekakuan rangka kemungkinan hanya sedikit mengubah $V_p$.
-        Apakah $(V_p/V_{p0})^2$ pada Persamaan~\eqref{eq:rasio-kekakuan}
-        mengikuti penurunan kekakuan rangka pada tanah jenuh belum dapat
-        dipastikan dari literatur. Hal ini diperlakukan sebagai asumsi yang
-        diuji oleh data penelitian ini.
-\end{enumerate}
-
 \section{Tegangan Efektif dan Tekanan Air Pori}
 
 Tegangan efektif $\sigma'$ dalam tanah adalah selisih antara tegangan total
-$\sigma$ dan tekanan air pori $u$ \cite{Samtani2006}:
-\begin{equation}
-  \sigma' = \sigma - u.
-  \label{eq:tegangan-efektif}
-\end{equation}
-Karena $V_s$ dipengaruhi oleh tegangan efektif \cite{Wair2012}, kenaikan
+$\sigma$ dan tekanan air pori $u$, atau $\sigma' = \sigma - u$
+\cite{Samtani2006}. Karena $V_s$ dipengaruhi oleh tegangan efektif \cite{Wair2012}, kenaikan
 tekanan air pori selama beban siklik menurunkan tegangan efektif dan,
 bersamaan dengan itu, menurunkan kekakuan rangka tanah. Kenaikan tekanan air
 pori dinyatakan dengan rasio tekanan air pori ekses $r_u$. Nilai $r_u = 100\%$
 berarti tegangan efektif sampel untuk sementara bernilai nol
 \cite{Boulanger2004}. Pengaruhnya pada $V_p$ tidak langsung. $V_p$ tanah jenuh
 terutama ditentukan oleh fluida pori (Subbab~\ref{sec:vp-jenuh}), sedangkan
-tegangan efektif hanya memengaruhi suku rangka tanah pada
-Persamaan~\eqref{eq:vp-b}.
+tegangan efektif hanya memengaruhi suku rangka tanah ($G_0$ dan $K_{b,0}$)
+pada model dua fase tersebut.
 
 \section{Kekakuan Tanah di Bawah Beban Siklik}
 
@@ -238,18 +237,19 @@ dan mengalami penurunan modulus lebih kecil pada regangan besar.
 \subsection{Degradasi terhadap Jumlah Siklus}
 
 Pada lempung, kekakuan juga turun seiring bertambahnya jumlah siklus.
-Penurunan ini dinyatakan dengan indeks degradasi $\delta$ dan parameter
-degradasi $t$ yang diusulkan oleh \cite{Idriss1978}, sebagaimana dikutip
-oleh \cite{Mortezaie2012}:
+Penurunan ini dinyatakan dengan indeks degradasi $\delta$ yang diusulkan
+oleh \cite{Idriss1978}, sebagaimana dikutip oleh \cite{Mortezaie2012}:
 \begin{equation}
-  \delta = \frac{G_N}{G_1}, \qquad t = -\frac{\log \delta}{\log N},
+  \delta = \frac{G_N}{G_1},
   \label{eq:degradasi}
 \end{equation}
 dengan $G_N$ dan $G_1$ modulus geser sekan pada siklus ke-$N$ dan siklus
-pertama \cite{Mortezaie2012}. Lempung dengan indeks plastisitas lebih tinggi
+pertama \cite{Mortezaie2012}. Parameter degradasi $t = -\log\delta / \log N$
+menyatakan seberapa cepat $\delta$ turun terhadap jumlah siklus pada skala
+logaritmik \cite{Mortezaie2012}. Lempung dengan indeks plastisitas lebih tinggi
 mengalami degradasi lebih kecil \cite{Mortezaie2012}.
 
-Definisi pada Persamaan~\eqref{eq:degradasi} berlaku untuk uji dengan
+Definisi $\delta$ pada Persamaan~\eqref{eq:degradasi} berlaku untuk uji dengan
 amplitudo regangan siklik tetap (\textit{strain-controlled})
 \cite{Mortezaie2012}. Penelitian ini berbeda dalam dua hal. Pertama, meja
 getar mengendalikan gerak meja, bukan regangan di dalam sampel. Kedua,
@@ -294,21 +294,10 @@ Yatesville yang dicampur 0 sampai 37\% butir halus (lanau, kaolinit, dan
 bentonit). Tanah tanpa plastisitas ($\mathrm{PI} = 0$) mengalami likuefaksi
 aliran (\textit{flow liquefaction}), sedangkan tanah dengan
 $\mathrm{PI} \approx 7$ atau lebih mengalami mobilitas siklik
-(\textit{cyclic mobility}), seperti pada Gambar~\ref{fig:polito-pi}.
+(\textit{cyclic mobility}).
 Plastisitas lebih menentukan perilaku ini daripada kadar butir halus
 \cite{Polito2025}. Semua campuran pada penelitian tersebut didominasi pasir,
 sehingga hasilnya tidak otomatis berlaku untuk lempung berpasir.
-
-\begin{figure}[htbp]
-  \centering
-  \includegraphics[width=0.62\textwidth]{polito-pi}
-  \caption[Likuefaksi aliran dan mobilitas siklik menurut batas cair dan
-    indeks plastisitas]{Likuefaksi aliran (segitiga) dan mobilitas siklik
-    (lingkaran) pada bagan klasifikasi tanah, dengan batas cair pada sumbu
-    mendatar dan indeks plastisitas pada sumbu tegak. Sumber: Polito dan
-    Martin (2025), lisensi \textit{Creative Commons Attribution} (CC BY).}
-  \label{fig:polito-pi}
-\end{figure}
 
 \subsection{Kecepatan Gelombang sebagai Indikator}
 
@@ -346,25 +335,13 @@ lebih besar menghasilkan $V_s$ lebih tinggi \cite{Priatna2026}.
 Pengaruh frekuensi pada ketahanan tanah tidak seragam di literatur.
 \cite{Nong2020} menguji pasir bersih dari Sungai Nakdong dengan uji geser
 sederhana langsung siklik (\textit{cyclic direct simple shear}) pada frekuensi
-0,05 sampai 1~Hz. Ketahanan likuefaksi naik ketika frekuensi naik
-(Gambar~\ref{fig:frekuensi-nong}). Pada pasir longgar, kenaikan dari 0,05 ke
+0,05 sampai 1~Hz. Ketahanan likuefaksi naik ketika frekuensi naik.
+Pada pasir longgar, kenaikan dari 0,05 ke
 1~Hz adalah 9,6\%, 12\%, dan 15\% pada tegangan efektif awal 50, 100, dan
 200~kPa. Pada pasir padat, kenaikan dari 0,05 ke 0,5~Hz adalah 19\% dan 11\%
 pada 100 dan 200~kPa. \cite{Nong2020} menjelaskan bahwa pada frekuensi rendah,
 regangan geser plastis terkumpul lebih cepat. Mereka menguji sampel elemen
 pada alat geser, bukan pada meja getar.
-
-\begin{figure}[htbp]
-  \centering
-  \includegraphics[width=0.9\textwidth]{nong-frekuensi}
-  \caption[Pengaruh frekuensi pembebanan pada ketahanan siklik pasir]{Pengaruh
-    frekuensi pembebanan pada ketahanan siklik pasir Nakdong: (a) pasir
-    longgar dan (b) pasir padat. CRR$_{15}$ adalah rasio ketahanan siklik pada
-    15 siklus, dan $\sigma'_{v0}$ adalah tegangan efektif vertikal awal.
-    Sumber: Nong \textit{et al.} (2020), lisensi \textit{Creative Commons Attribution}
-    (CC BY).}
-  \label{fig:frekuensi-nong}
-\end{figure}
 
 Hasil berlawanan dilaporkan oleh \cite{Dash2016}: pada pasir jenuh,
 frekuensi yang lebih tinggi menaikkan tekanan air pori lebih cepat dan

@@ -23,6 +23,22 @@ trusted.
 - **Revisit if:** the supervisor answers Q9 with "no", or the rig cannot
   send P-waves.
 
+### D18 · Bab II equations are assumed to be used in the results
+
+- **Date:** 2026-12-21 · **Status:** provisional
+- **Keywords:** Vp, Vs, stiffness, plasticity index, cycles
+- **What:** Until Bab III and Bab IV exist, Bab II keeps numbered equations
+  for v = L/Δt, M = ρVp², (Vp,N/Vp0)², Gmax = ρVs², PI = LL − PL and
+  δ = G_N/G_1. The two-phase Vp model (S5), σ' = σ − u and the parameter t
+  stay in sentences without an equation number.
+- **Why:** Arra's instruction on 2026-12-21: Bab II should use the equations
+  the results will use, and she does not know yet which those are, so treat
+  them as used. Only the first three follow from D13. Gmax needs Vs to be
+  read (P7), PI needs Atterberg tests on the soil, and δ is compared only
+  qualitatively with the stiffness ratio (F20, F22). **Unverified** that the
+  results compute these.
+- **Revisit if:** Bab III fixes what is measured and computed.
+
 ## Findings
 
 ### F3 · Both theses detect liquefaction by eye

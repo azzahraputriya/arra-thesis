@@ -155,3 +155,17 @@ How the thesis text is written: spelling, numbers, italics and style. The
 - Registration at kbbi.kemendikdasmen.go.id/Account/Register never sent the
   confirmation email. To try: spam folders, logging in anyway, "Lupa kata
   sandi", another email address, or writing to adminkbbi@kemdikbud.go.id.
+
+### Q12 · Which diagram of P- and S-wave motion goes in Bab II?
+
+- **Status:** open
+- **Keywords:** citation, Vp, Vs
+- Arra asked for a picture of P and S motion next to the comparison table
+  and for two options. Option A is an original drawing, made with
+  matplotlib by the AI session from the description of the two waves in S2.
+  Option B is one frame of each F35 animation. A is sharper and has no
+  share-alike duty; B is a published source but low resolution. Both are
+  in the PR with a "[Pilihan A]" and "[Pilihan B]" mark. After Arra picks,
+  delete the other figure, its file, the marks, and the sentence "salah
+  satunya akan dihapus". If A is kept, the AI-use statement names the
+  drawing.

@@ -121,6 +121,27 @@ What the thesis studies and how it is framed.
   said it is needed (Q11 asks).
 - **Revisit if:** the supervisor wants the basics inside Bab II.
 
+### D17 · Bab II carries no figures from other studies
+
+- **Date:** 2026-12-21 · **Status:** decided
+- **Keywords:** citation, Vp, saturation, stiffness
+- **What:** The four figures reused in Bab II (S6 Fig. 6, S5 Fig. 22, S10
+  Fig. 7, S9 Fig. 8; F34) are removed. Their findings stay as cited
+  sentences. The P-wave material is now one section, 2.1 "Gelombang P"
+  (velocity and constrained modulus, laboratory measurement, effect of
+  saturation), followed by the S-wave comparison. The saturation caveat of
+  D16, once subbab 2.3, is now 2.1.3.
+- **Why:** Arra's decision on 2026-12-21, after asking whether each figure is
+  needed in a theory chapter. Each one was another study's data, not theory:
+  S6 and S5 made the same point, S10 repeated a PI threshold already written
+  in the text, and S9 showed only one direction of a frequency effect that
+  the literature reports both ways (F31). They were chosen partly because
+  their licence allowed reuse (F34).
+- **Considered:** keep only S5 Fig. 22, and add a table in place of S9 Fig. 8.
+  Arra preferred to remove all four.
+- **Revisit if:** Bab IV plots the soil on the LL–PI chart (S10 Fig. 7 would
+  then have a use), or the supervisor asks for illustrations.
+
 ## Open questions
 
 ### Q1 · Thesis sentence

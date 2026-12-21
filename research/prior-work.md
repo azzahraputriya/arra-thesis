@@ -251,6 +251,20 @@ permission. Section and table numbers in this folder refer to those drafts.
   and Mortezaie 2012; copyright of their authors). Figures are crops of the
   published figure, with no change.
 - **Source:** the licence statements in S4–S7, S9, S10.
+- **Status:** no longer applied: D17 removed all four figures from Bab II.
+
+### F35 · Two open-licence animations of P- and S-wave motion exist
+
+- **Keywords:** citation, Vp, Vs
+- Wikimedia Commons holds "Onde compression impulsion 1d 30 petit.gif" (P)
+  and "Onde cisaillement impulsion 1d 30 petit.gif" (S), both by Christophe
+  Dang Ngoc Chan, dated 2006-11-20, "own work", CC BY-SA 3.0, 305 × 231 px.
+  A frame of each was extracted and viewed: the S frame shows the shear
+  clearly, the P frame shows only a thin compressed band, and the resolution
+  is low. CC BY-SA asks for credit and for the same licence on an adapted
+  copy, and a cropped frame is an adaptation.
+- **Source:** the licence and author fields of the Commons file-information
+  API, read on 2026-12-21.
 
 ## Open questions
 
