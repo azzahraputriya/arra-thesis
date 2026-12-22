@@ -266,6 +266,32 @@ permission. Section and table numbers in this folder refer to those drafts.
 - **Source:** the licence and author fields of the Commons file-information
   API, read on 2026-12-21.
 
+### F36 · A CC BY textbook figure of P- and S-wave motion exists
+
+- **Keywords:** citation, Vp, Vs
+- Arra asked on 2026-12-22 for a figure from a reference instead of the
+  AI-drawn option A of Q12, and allowed a textbook. Steven Earle,
+  *Physical Geology*, 2nd edition, BCcampus, 2019 (print ISBN
+  978-1-77420-027-8), section 9.1, Figure 9.1.2: a compression wave in a
+  spring and a shear wave in a rope, with arrows for hand motion and
+  propagation, labels in English. Caption: "A compression wave can be
+  illustrated by a spring (like a Slinky) that is given a sharp push at one
+  end. A shear wave can be illustrated by a rope that is given a quick
+  flick." Credit line: "Figures 9.1.1, 9.1.2, 9.1.4, 9.1.5, 9.1.6, 9.1.7:
+  © Steven Earle. CC BY." The book is under CC BY 4.0, which asks for credit
+  and a note of changes, with no share-alike duty. The image is 1024 × 683
+  px and was viewed. It is an analogy (spring and rope), not particles in a
+  medium.
+- Not checked: Kramer and Stewart, *Geotechnical Earthquake Engineering*,
+  2nd edition, CRC Press, 2024 (doi 10.1201/9781003512011), chapter 2
+  "Seismology and Earthquakes", pp. 27–66, is paywalled; whether it holds a
+  body-wave figure, and its number, is **unverified** until Arra reaches it
+  through ITB's library.
+- **Source:** the chapter page on opentextbc.ca/physicalgeology2ed and a
+  Pressbooks copy, read on 2026-12-22; ISBN and licence from the book's
+  copyright page as indexed by web search; Crossref record of the Kramer
+  and Stewart book.
+
 ## Open questions
 
 ### Q6 · Has the sand-to-clay idea been done?
