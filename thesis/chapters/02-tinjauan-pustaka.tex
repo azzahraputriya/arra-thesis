@@ -1,10 +1,9 @@
 \chapter{TINJAUAN PUSTAKA}
 \label{ch:tinjauan-pustaka}
 
-Konsep dasar gelombang seismik, yaitu gelombang P dan gelombang S, persamaan
-kecepatannya, nisbah Poisson, dan densitas, serta mekanisme umum
-likuefaksi, sudah diuraikan oleh \cite{Priatna2026} dan tidak diulang pada
-bab ini. Bab ini hanya memuat hal yang dipakai langsung oleh penelitian ini:
+Konsep dasar gelombang seismik dan mekanisme umum likuefaksi sudah
+diuraikan oleh \cite{Priatna2026}. Bab ini hanya merangkum bagian yang
+dipakai langsung oleh penelitian ini:
 kekakuan tanah yang dinyatakan dengan $V_p$, perilaku $V_p$ pada tanah jenuh,
 perilaku tanah berbutir halus di bawah beban siklik, serta pengaruh
 densitas, ukuran butir, dan frekuensi getaran.
@@ -101,7 +100,10 @@ sekitar 95\% \cite{Astuto2023}.
 
 Sumber-sumber ini memakai $V_p$ untuk menilai derajat kejenuhan
 \cite{Astuto2023,Cordeiro2022,MolinaGomez2024}, sedangkan kekakuan rangka
-tanah diikuti dengan $V_s$ \cite{Ishihara2004}. \cite{Ishihara2004} mengukur
+tanah diikuti dengan $V_s$ \cite{Ishihara2004}. Pada pasir Toyoura,
+ketahanan likuefaksi naik sekitar dua kali lipat pada $V_p$ sekitar
+400~m/s, yaitu ketika $B$ mendekati nol dan $S_r$ sekitar 90\%
+\cite{Ishihara2004}. \cite{Ishihara2004} mengukur
 $V_p$ hanya pada awal uji siklik, bukan selama atau sesudah pembebanan siklik.
 Dari sumber yang dibaca, tidak ada penelitian yang menguji $V_p$ setelah rangka
 tanah jenuh melunak. Konsekuensinya ada dua bagi penelitian ini.
@@ -131,7 +133,10 @@ terutama ditentukan oleh massa jenis, angka pori, dan tegangan efektif tanah.
 Jenis tanah, umur, lingkungan pengendapan, sementasi, dan riwayat tegangan
 memberi pengaruh sekunder \cite{Wair2012}. $G_{\max}$ dapat diukur dengan
 alat \textit{resonant column} atau \textit{bender element}
-\cite{Wair2012}.
+\cite{Wair2012}. Karena itu, $V_s$ juga dipakai untuk menilai ketahanan
+likuefaksi \cite{Andrus2000}. $V_s$ dan ketahanan likuefaksi dipengaruhi
+oleh faktor yang sama, misalnya angka pori, keadaan tegangan, riwayat
+tegangan, dan umur geologi \cite{Andrus2003}.
 
 Gelombang S tidak merambat melalui fluida \cite{Priatna2026}. Karena itu,
 air pori tidak ikut menentukan $V_s$. Pada pasir Toyoura, $V_s$ tetap 216~m/s
@@ -197,6 +202,7 @@ dapat ditentukan pada domain waktu, dengan korelasi silang, atau pada domain
 frekuensi \cite{Yamashita2009}.
 
 \section{Tegangan Efektif dan Tekanan Air Pori}
+\label{sec:tegangan-efektif}
 
 Tegangan efektif $\sigma'$ dalam tanah adalah selisih antara tegangan total
 $\sigma$ dan tekanan air pori $u$, atau $\sigma' = \sigma - u$
@@ -254,9 +260,8 @@ hanya dibandingkan secara kualitatif dengan nilai $\delta$ dan $t$ dari uji
 
 Pada pasir jenuh yang dibebani secara siklik tanpa drainase, tekanan air
 pori ekses naik secara bertahap dan tegangan efektif rata-rata turun.
-Rasio tekanan air pori ekses dapat mencapai $r_u = 100\%$, yaitu keadaan
-ketika sampel untuk sementara tidak memiliki tegangan efektif. Keadaan ini
-disebut likuefaksi awal (\textit{initial liquefaction}) \cite{Boulanger2004}.
+Ketika $r_u$ mencapai 100\% (Subbab~\ref{sec:tegangan-efektif}), sampel
+mengalami likuefaksi awal (\textit{initial liquefaction}) \cite{Boulanger2004}.
 Pada keadaan tersebut, kekakuan geser pasir hampir nol \cite{Boulanger2004}.
 
 \subsection{Tanah yang Berperilaku seperti Pasir dan seperti Lempung}
@@ -286,21 +291,6 @@ $\mathrm{PI} \approx 7$ atau lebih mengalami mobilitas siklik
 Plastisitas lebih menentukan perilaku ini daripada kadar butir halus
 \cite{Polito2025}. Semua campuran pada penelitian tersebut didominasi pasir,
 sehingga hasilnya tidak otomatis berlaku untuk lempung berpasir.
-
-\subsection{Kecepatan Gelombang sebagai Indikator}
-
-\cite{Andrus2000} mengembangkan penilaian ketahanan likuefaksi berdasarkan
-$V_s$. Penggunaan $V_s$ untuk tujuan ini beralasan karena $V_s$ dan
-ketahanan likuefaksi dipengaruhi oleh faktor yang sama, misalnya angka pori,
-keadaan tegangan, riwayat tegangan, dan umur geologi \cite{Andrus2003}.
-
-$V_p$ dipakai dengan cara lain. Pada pasir Toyoura, ketahanan likuefaksi naik
-sekitar dua kali lipat pada $V_p$ sekitar 400~m/s, yaitu ketika $B$ mendekati
-nol dan $S_r$ sekitar 90\% \cite{Ishihara2004}. \cite{Cordeiro2022} juga
-membandingkan ketahanan likuefaksi pasir aluvial alami pada kondisi jenuh
-penuh dan jenuh sebagian. Pada kedua penelitian ini, $V_p$ menyatakan
-kejenuhan yang berkaitan dengan ketahanan likuefaksi, bukan kekakuan rangka
-tanah.
 
 \section{Densitas, Ukuran Butir, dan Frekuensi Getaran}
 
@@ -342,9 +332,7 @@ rendah \cite{Mortezaie2012}. Jadi, arah pengaruh frekuensi bergantung pada
 jenis tanah dan alat uji. Tidak ada uji di atas yang memakai meja getar atau
 tanah lempung berpasir.
 
-\section{Batas Atterberg dan Campuran Lempung--Pasir}
-
-\subsection{Batas Atterberg}
+\section{Batas Atterberg}
 
 Batas cair (LL) dan batas plastis (PL) adalah kadar air pada batas
 perubahan perilaku tanah berbutir halus. Selisih keduanya adalah indeks
@@ -355,21 +343,8 @@ plastisitas \cite{Samtani2006}:
 \end{equation}
 Uji batas Atterberg dilakukan pada bagian tanah yang lolos saringan
 nomor 40, yang bukaannya 0,425~mm \cite{Samtani2006}. Butir pasir yang lebih kasar dari
-ukuran ini tidak ikut diuji, sehingga penambahan pasir kasar ke dalam
-lempung tidak mengubah indeks plastisitas yang terukur.
-
-\subsection{Perilaku Siklik Campuran Lempung dan Pasir}
-
-\cite{Sun2024} menguji lempung laut dengan kadar pasir 0, 25, 50, dan 75\%
-pada uji \textit{cyclic direct simple shear}. Makin tinggi kadar pasir,
-makin cepat tegangan efektif turun dan regangan geser bertambah.
-\cite{Gu2022} menggetarkan pasir dengan kadar lempung 0, 10, dan 20\% pada
-uji meja getar \textit{centrifuge}. Ketahanan likuefaksi naik dari kadar
-lempung 0 ke 10\%, lalu turun dari 10 ke 20\%. Ketiga penelitian ini
-memakai campuran yang disusun sendiri. Penelitian ini
-memakai satu jenis lempung berpasir alami yang tidak dicampur secara manual,
-sehingga indeks plastisitasnya satu nilai yang diukur dan tidak
-divariasikan.
+ukuran ini tidak ikut diuji, sehingga indeks plastisitas yang terukur
+hanya mewakili bagian halus tanah.
 
 \section{Penelitian Terdahulu}
 

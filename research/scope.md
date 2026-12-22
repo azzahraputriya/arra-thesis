@@ -142,6 +142,27 @@ What the thesis studies and how it is framed.
 - **Revisit if:** Bab IV plots the soil on the LL–PI chart (S10 Fig. 7 would
   then have a use), or the supervisor asks for illustrations.
 
+### D20 · Bab II drops the sand-clay mixture subsection and the indicator subsection
+
+- **Date:** 2026-12-22 · **Status:** decided
+- **Keywords:** sandy clay, Vp, Vs, liquefaction
+- **What:** Bab II loses two subsections. "Perilaku Siklik Campuran Lempung
+  dan Pasir" (Sun 2024, Gu 2022) is removed, and II.7 is now "Batas
+  Atterberg" alone; its last sentence now says the measured PI stands for
+  the fine part of the soil. "Kecepatan Gelombang sebagai Indikator" is
+  removed: its Vs sentences (Andrus 2000, 2003) move to II.2 and its Vp
+  sentence (Ishihara 2004) to II.1.3. The repeated r_u = 100% explanation in
+  II.5.1 now points to II.3, and the chapter opening no longer says the
+  liquefaction mechanism is left out.
+- **Why:** Arra asked on 2026-12-22 to trim Bab II first. The mixture
+  subsection served the dropped sand-content variable (D8, D11); the
+  indicator subsection repeated II.1.3 and II.8.
+- **Considered:** keeping II.7.2 as one context paragraph; Arra chose to
+  remove it after confirming that II.4 and II.5 (cyclic behaviour in
+  general) stay.
+- **Revisit if:** the supervisor wants sand-clay mixture studies as context
+  for the sandy clay.
+
 ## Open questions
 
 ### Q1 · Thesis sentence
