@@ -97,6 +97,27 @@ How the thesis text is written: spelling, numbers, italics and style. The
   done yet: "et al." is common in Indonesian theses, and nobody has asked
   for it.
 
+### D19 · Bab II shows P- and S-wave motion with Earle's textbook figure
+
+- **Date:** 2026-12-22 · **Status:** decided
+- **Keywords:** citation, Vp, Vs
+- **What:** Bab II shows the motion of P and S waves with Figure 9.1.2 of
+  Earle (2019), *Physical Geology*, 2nd edition (F36): a spring for the P
+  wave and a rope for the S wave. The figure is used whole, with its English
+  labels, and the caption credits the book and the CC BY 4.0 licence.
+  Options A and B of Q12, their files and their marks are removed.
+- **Why:** Arra's choice on 2026-12-22: a figure from a reference rather than
+  one drawn by the AI, and a textbook is acceptable. Of the sources checked,
+  F36 is sharp, published, and needs only a credit line. This does not go
+  against D17, which removed other studies' data figures; this one
+  illustrates theory.
+- **Considered:** option A (drawn by the AI, Q12), option B (low-resolution
+  CC BY-SA animation frames, F35), Kramer and Stewart (2024) (paywalled,
+  not checked).
+- **Revisit if:** the supervisor wants particles in a medium rather than an
+  analogy, or Indonesian labels (CC BY allows a relabelled copy with a note
+  of the change).
+
 ## Findings
 
 ### F9 · KBBI on words from the earlier theses
@@ -158,7 +179,7 @@ How the thesis text is written: spelling, numbers, italics and style. The
 
 ### Q12 · Which diagram of P- and S-wave motion goes in Bab II?
 
-- **Status:** open
+- **Status:** answered by D19
 - **Keywords:** citation, Vp, Vs
 - Arra asked for a picture of P and S motion next to the comparison table
   and for two options. Option A is an original drawing, made with
