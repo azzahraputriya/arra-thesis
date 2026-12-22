@@ -163,6 +163,25 @@ What the thesis studies and how it is framed.
 - **Revisit if:** the supervisor wants sand-clay mixture studies as context
   for the sandy clay.
 
+### D21 · Bab II adds liquefaction factors, Vp against porosity, and soil classification
+
+- **Date:** 2026-12-22 · **Status:** decided
+- **Keywords:** liquefaction, Vp, density, grain size, sandy clay, Atterberg limits
+- **What:** Bab II gains II.5.1 "Faktor yang Memengaruhi Likuefaksi"
+  (F38), a paragraph in II.6.1 on Vp against density and grain size in
+  saturated soil (F37), and II.7 becomes "Ukuran Butir, Batas Atterberg,
+  dan Klasifikasi Tanah" with new II.7.1 on grain-size analysis and II.7.3
+  on USCS classification (F38). "Lempung berpasir (sandy clay)" stays the
+  thesis term; the USCS names appear once in brackets.
+- **Why:** Arra asked on 2026-12-22 whether Bab II names the liquefaction
+  factors (it did not, in one place), and approved the additions. Bab I
+  asks how density and grain size affect Vp, which Bab II had covered only
+  for Vs.
+- **Considered:** putting grain-size analysis and classification in Bab
+  III instead.
+- **Revisit if:** Hamilton and Bachman's full text says something other
+  than its abstract, or the supervisor wants these in Bab III.
+
 ## Open questions
 
 ### Q1 · Thesis sentence

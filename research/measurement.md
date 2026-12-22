@@ -180,6 +180,29 @@ trusted.
   of the cyclic tests, p. 384). Bab II says this in subbab 2.3.
 - **Source:** S5 Eq. 5 and Tables 4–5, S4 p. 382. Arithmetic is ours.
 
+### F37 · In saturated soil, Vp follows porosity, and only by a few percent
+
+- **Keywords:** Vp, saturation, density, grain size
+- Zimmer et al. 2007 (*Geophysics* 72(1), E15–E25, doi
+  10.1190/1.2364849), read in full from the authors' copy: clean sands and
+  glass beads, porosity 0,26–0,44 set by grain-size mixing and compaction.
+  Water-saturated Vp, computed by Gassmann substitution from dry
+  measurements, "demonstrate a consistent increase with decreasing
+  porosity" (abstract, p. E15); the low- to high-porosity difference is
+  "300 m/s (15%)" (p. E19, Fig. 4); the trend fits the Reuss average of
+  water and quartz (p. E21).
+- Hamilton and Bachman 1982 (*JASA* 72(6), 1891–1904, doi
+  10.1121/1.388539), abstract only (paywalled): in saturated marine
+  sediments "compressibility of pore water is the critical factor", and
+  average velocity can be predicted from mean grain size or porosity
+  "within 1% or 2%".
+- Not used: Foti et al. 2002 and Emerson and Foray 2006 (abstracts or
+  metadata only).
+- An AI estimate with Wood's equation, not from any source: about 3%
+  change in Vp per 0,05 change in porosity near porosity 0,40–0,45. The
+  sonic viewer's resolution has to be checked against changes this size.
+- **Source:** searches by the assistant on 2026-12-22.
+
 ## Proposals
 
 ### P1 · Track Vs during shaking

@@ -35,6 +35,28 @@ prepared.
   clay-sand mixture would test at the clay's own PI.
 - **Source:** S2 Table III.1 (PDF p. 34).
 
+### F38 · Liquefaction factors and the USCS name of a sandy clay, with pages
+
+- **Keywords:** liquefaction, plasticity index, relative density, grain size, sandy clay, Atterberg limits
+- Factors: relative density and confining stress (Boulanger and Idriss
+  2004, p. 2-1); dense soils dilate and expel less water (Andrus 2003, p.
+  19); PI < 7 sand-like, PI ≥ 7 clay-like (Boulanger and Idriss 2004, pp.
+  2-12, 5-1); magnitude and cycles through the magnitude scaling factor
+  (Andrus 2003, p. 13); age and cementation, with the Vs procedure limited
+  to uncemented Holocene soils (Andrus 2003, pp. 2, 20). None of these
+  sources names shaking frequency as a factor.
+- Grain size: sieve above 0,075 mm and hydrometer below, plotted as a
+  gradation curve; the hydrometer gives "only approximate results"
+  (Samtani and Nowatzki 2006, pp. 2-9, 5-12, 5-15).
+- USCS (Samtani and Nowatzki 2006, Table 4-9, pp. 4-15–4-16, after ASTM
+  D2487): fine-grained if ≥ 50% passes No. 200; CL if LL < 50 and PI > 7 on
+  or above the A-line, CH if LL ≥ 50 on or above it; ≥ 30% retained, mostly
+  sand, adds "sandy"; 15–29% adds "with sand".
+- If Arra's sandy clay has PI ≥ 7, Boulanger and Idriss call its failure
+  cyclic failure, not liquefaction (see D14, D15).
+- **Source:** the open PDFs of the three reports, read by the assistant on
+  2026-12-22.
+
 ## Proposals
 
 ### P2 · Make plasticity the main variable
