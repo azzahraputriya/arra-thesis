@@ -203,6 +203,24 @@ trusted.
   sonic viewer's resolution has to be checked against changes this size.
 - **Source:** searches by the assistant on 2026-12-22.
 
+### F41 · Travel times read to 0,01 ms are too coarse for a saturated Vp
+
+- **Keywords:** Vp, saturation, repeatability, prior work
+- S2's Table IV.1 fits Vs = L/ts with L = 7 cm, the box's short side:
+  0,48 ms gives 145,83 m/s and 0,47 ms gives 148,94 m/s. All its arrival
+  times are listed to 0,01 ms, so its Vs values differ by single reading
+  steps. (In Table IV.2 some rows are off by one step.)
+- The P arrival is listed as 0,11 to 0,12 ms. Over 7 cm that is about 580
+  to 640 m/s, far below water (1.492 m/s, F26). The table does not say if
+  the sample was dry or saturated, or if a system delay is included.
+- **Our arithmetic:** at Vp = 1.500 m/s the travel time is 47 us over 7 cm,
+  133 us over 20 cm and 200 us over 30 cm. One 0,01 ms step then changes
+  Vp by about 21%, 7,5% and 5%. The expected effects are a few percent
+  (F37) or less (F29). A 1% change in Vp over 7 cm is about 0,5 us.
+- **Unverified:** whether 0,01 ms is the instrument's limit or only how S2
+  rounded. Check on the oscilloscope before Bab III fixes the method.
+- **Source:** S2 Tables IV.1 and IV.2 and III.3.1, read on 2026-12-23.
+
 ## Proposals
 
 ### P1 · Track Vs during shaking
@@ -256,3 +274,11 @@ trusted.
   waves, or must it stand alone? Bab II is written with S2 cited (D16).
 - **Status:** open. Arra takes it to the supervisor. It carries the part
   of Q9 that F26 did not settle.
+
+### Q12 · What time resolution and wave path does the rig allow?
+
+- **Keywords:** Vp, repeatability
+- Can the arrival be read to 0,1–0,5 us, and can the transducers sit on the
+  20 or 30 cm sides instead of the 7 cm side (F41)? What is the delay at
+  zero distance?
+- **Status:** open, to check in the lab.
