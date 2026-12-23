@@ -182,6 +182,21 @@ What the thesis studies and how it is framed.
 - **Revisit if:** Hamilton and Bachman's full text says something other
   than its abstract, or the supervisor wants these in Bab III.
 
+### D22 · Bab II drops the prior work section
+
+- **Date:** 2026-12-23 · **Status:** decided
+- **Keywords:** prior work, Vp, Vs, sandy clay
+- **What:** II.8 "Penelitian Terdahulu" is removed. Bab I still says how the
+  thesis differs from S1, S2 and the centrifuge studies. The statement that
+  no study was found measuring Vp between blocks of cycles (F33) is no
+  longer in the thesis text.
+- **Why:** Arra's decision on 2026-12-23, to learn the comparison by heart
+  for the defense instead.
+- **Considered:** keeping it with a comparison table and trimming the
+  overlap with Bab I, which the assistant recommended.
+- **Revisit if:** the supervisor or an examiner asks for a prior work
+  section. The old text is in the git history. Q6 stays open.
+
 ## Open questions
 
 ### Q1 · Thesis sentence
