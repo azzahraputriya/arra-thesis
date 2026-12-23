@@ -55,6 +55,14 @@ cycles, and whether water can drain.
 - All are element tests on sand or kaolinite, none on a shaker table.
 - **Source:** S9, S11, `Mortezaie2012`.
 
+### F40 · Peak acceleration of sinusoidal motion is A(2πf)²
+
+- **Keywords:** acceleration, amplitude, frequency, shaker table
+- a_max = Aω² (Eq. 15.8) with ω = 2πf. At fixed amplitude, doubling the
+  frequency gives four times the acceleration. That the shaker table moves
+  as a sine is an assumption, **unverified** on the rig.
+- **Source:** `Moebs2016`, section 15.1, read online on 2026-12-23.
+
 ## Proposals
 
 ### P6 · Vary amplitude and frequency independently

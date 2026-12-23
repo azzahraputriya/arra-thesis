@@ -197,6 +197,20 @@ What the thesis studies and how it is framed.
 - **Revisit if:** the supervisor or an examiner asks for a prior work
   section. The old text is in the git history. Q6 stays open.
 
+### D23 · Bab II adds soil density basics and the shaking acceleration formula
+
+- **Date:** 2026-12-23 · **Status:** decided
+- **Keywords:** density, saturation, frequency, amplitude, acceleration
+- **What:** New II.6.1 on porosity, void ratio, water content, dry and
+  saturated density (F39), and a paragraph with a_max = A(2πf)² at the end
+  of the frequency subsection (F40). The text suggests reporting sandy clay
+  density as dry density or void ratio, not relative density.
+- **Why:** Arra approved both on 2026-12-23. Density is the first variable
+  but Bab II used void ratio and porosity without defining them. With a
+  fixed amplitude, frequency and acceleration change together (F1, F2, P6).
+- **Revisit if:** Bab III fixes how density is measured, or the shaker
+  table's amplitude can be set.
+
 ## Open questions
 
 ### Q1 · Thesis sentence

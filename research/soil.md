@@ -57,6 +57,19 @@ prepared.
 - **Source:** the open PDFs of the three reports, read by the assistant on
   2026-12-22.
 
+### F39 · Weight-volume relations, with pages
+
+- **Keywords:** density, relative density, saturation, soil
+- Samtani and Nowatzki 2006: porosity (Eq. 2-1) and void ratio (Eq. 2-2),
+  p. 2-3; relative density for coarse-grained soil (Eq. 2-2a), pp. 2-3 to
+  2-4; water content (Eq. 2-4), pp. 2-4 to 2-5; Gs of clays usually 2,5 to
+  2,9, average 2,7, p. 2-7; dry and saturated unit weight, Table 2-2. The
+  page numbers follow the footers in the text extracted from the PDF.
+- The source writes unit weights. Bab II divides by g to get densities, and
+  derives n = e/(1+e) from the two definitions.
+- **Source:** Chapter 2 of the manual, read by the assistant on 2026-12-23
+  from a copy on pdhonline.com (the FHWA site refused the download).
+
 ## Proposals
 
 ### P2 · Make plasticity the main variable

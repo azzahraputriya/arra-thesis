@@ -305,6 +305,42 @@ sehingga hasilnya tidak otomatis berlaku untuk lempung berpasir.
 Densitas, ukuran butir, dan frekuensi getaran adalah tiga variabel yang
 divariasikan pada penelitian ini.
 
+\subsection{Massa Jenis, Angka Pori, dan Porositas}
+\label{sec:massa-jenis}
+
+Tanah terdiri atas butir padat, air, dan udara. Banyaknya rongga di antara
+butir dinyatakan dengan porositas $n$ dan angka pori $e$ \cite{Samtani2006}:
+\begin{equation}
+  n = \frac{V_v}{V}, \qquad e = \frac{V_v}{V_b}, \qquad n = \frac{e}{1 + e},
+  \label{eq:porositas}
+\end{equation}
+dengan $V_v$ volume rongga, $V_b$ volume butir padat, dan $V$ volume total.
+Makin kecil angka pori, makin padat tanahnya. Kadar air $w$ adalah
+perbandingan berat air terhadap berat butir padat, yang diukur dengan
+mengeringkan tanah di dalam oven \cite{Samtani2006}.
+
+Massa jenis total $\rho$ adalah massa butir dan air dibagi volume total. Nilai
+ini berubah bila kadar air berubah. Massa jenis kering $\rho_d$ hanya
+menghitung massa butir, sehingga lebih tepat untuk membandingkan kepadatan
+sampel. Hubungannya, yang diturunkan dari hubungan berat isi pada
+\cite{Samtani2006}, adalah
+\begin{equation}
+  \rho_d = \frac{\rho}{1 + w} = \frac{G_s \, \rho_w}{1 + e},
+  \label{eq:massa-jenis-kering}
+\end{equation}
+dengan $G_s$ berat jenis relatif butir dan $\rho_w$ massa jenis air. Nilai
+$G_s$ lempung umumnya 2,5 sampai 2,9 \cite{Samtani2006}. Pada tanah jenuh,
+seluruh rongga terisi air, sehingga
+\begin{equation}
+  \rho_{\mathrm{sat}} = \rho_d + n \rho_w .
+  \label{eq:massa-jenis-jenuh}
+\end{equation}
+Untuk sampel jenuh, $\rho$ pada Persamaan~\eqref{eq:modulus-terkekang} adalah
+$\rho_{\mathrm{sat}}$. Kepadatan pasir juga sering dinyatakan dengan kerapatan
+relatif, yang membandingkan angka pori dengan nilai minimum dan maksimumnya.
+Ukuran ini berlaku untuk tanah berbutir kasar \cite{Samtani2006}, sehingga
+kepadatan lempung berpasir lebih sesuai dinyatakan dengan $\rho_d$ atau $e$.
+
 \subsection{Densitas dan Ukuran Butir}
 
 $G_{\max}$ dan $V_s$ ditentukan terutama oleh massa jenis dan angka pori
@@ -354,6 +390,19 @@ tinggi, sedangkan tekanan air pori lebih tinggi pada frekuensi yang lebih
 rendah \cite{Mortezaie2012}. Jadi, arah pengaruh frekuensi bergantung pada
 jenis tanah dan alat uji. Tidak ada uji di atas yang memakai meja getar atau
 tanah lempung berpasir.
+
+Pada meja getar, frekuensi juga menentukan percepatan. Bila gerak meja
+dianggap sinusoidal dengan amplitudo simpangan $A$ dan frekuensi $f$,
+percepatan maksimumnya adalah \cite{Moebs2016}
+\begin{equation}
+  a_{\max} = A \, (2 \pi f)^2 .
+  \label{eq:percepatan}
+\end{equation}
+Jadi, pada amplitudo yang tetap, frekuensi yang dinaikkan dua kali membuat
+percepatan maksimum naik empat kali. Dalam keadaan ini, perubahan kekakuan
+tanah tidak dapat dikaitkan dengan frekuensi saja, karena percepatannya ikut
+berubah. Pengaruh keduanya baru dapat dipisahkan bila amplitudo ikut diatur
+sehingga percepatan maksimum tetap.
 
 \section{Ukuran Butir, Batas Atterberg, dan Klasifikasi Tanah}
 
