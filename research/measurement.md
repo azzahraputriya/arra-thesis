@@ -39,6 +39,18 @@ trusted.
   results compute these.
 - **Revisit if:** Bab III fixes what is measured and computed.
 
+### D24 · Measure the P-wave only
+
+- **Date:** 2026-12-27 · **Status:** decided (Arra's answer; not stated whether it is the supervisor's)
+- **Keywords:** Vp, Vs, stiffness, saturation
+- **What:** Only Vp is measured. P7 (read Vs too) is not taken up. Bab II
+  keeps Vs as theory for comparison.
+- **Why:** Arra's answer on 2026-12-27.
+- **Risk:** by F26 and F29 Vp may barely move when the skeleton softens, and
+  without Vs a flat result cannot be told apart from no softening. Bab III
+  then needs a saturation check, repeats (P4) and a fine time reading (Q12).
+- **Revisit if:** trial runs show no change in Vp, or the supervisor asks for Vs.
+
 ## Findings
 
 ### F3 · Both theses detect liquefaction by eye
@@ -292,7 +304,7 @@ trusted.
   (S1, S2, F28). Reading both would let Vs carry the stiffness and Vp carry
   the saturation, which is how the sources use them. Bab II already holds
   Vs as the comparison (D16).
-- **Status:** not chosen. Needs the supervisor (Q11).
+- **Status:** not chosen (D24).
 
 ## Open questions
 

@@ -211,6 +211,24 @@ What the thesis studies and how it is framed.
 - **Revisit if:** Bab III fixes how density is measured, or the shaker
   table's amplitude can be set.
 
+### D26 · Proposal text: three chapters, S13 cited, "likuefaksi" explained
+
+- **Date:** 2026-12-27 · **Status:** decided
+- **Keywords:** liquefaction, cyclic softening, plasticity index, prior work, citation
+- **What:** For the proposal defense the text ends at Bab III, so Bab I's
+  outline lists three chapters. Bab I cites S13 and gives a reason for the
+  P-wave: to test whether the Vp change reported in sand also happens in
+  sandy clay. It says "potensi likuefaksi" is meant broadly, as saturated
+  soil weakening under cyclic load, until PI is known. Bab II.1.3 now says
+  S13 reported a Vp drop and why it is not conclusive (F43, F44). Bab II no
+  longer cites S2 for basic wave theory (changes D16): particle motion is
+  from Moebs et al. 2016, section 16.1, and "S waves are stopped
+  altogether" in liquid is from Earle 2019, section 9.1.
+- **Why:** Arra asked for textbooks and said three chapters are enough. The
+  reason for the P-wave and the broad meaning of the term were worded by the
+  assistant. **Unverified:** the supervisor has not seen either.
+- **Revisit if:** the final thesis adds Bab IV and V, or PI is measured.
+
 ## Open questions
 
 ### Q1 · Thesis sentence

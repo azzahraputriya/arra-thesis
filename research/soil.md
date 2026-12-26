@@ -23,6 +23,16 @@ prepared.
 - **Revisit if:** the Atterberg test gives PI below 7, so the soil is not
   clay-like (F13, D14); or the supervisor renames the soil.
 
+### D25 · The soil comes from in front of Arra's house
+
+- **Date:** 2026-12-27 · **Status:** provisional, waiting for soil tests
+- **Keywords:** soil, sandy clay, Atterberg limits, grain size
+- **What:** The sample is natural soil dug in front of Arra's house.
+- **Why:** Arra's answer on 2026-12-27.
+- **Unverified:** that it is a sandy clay. The title depends on it, so test
+  grain size and Atterberg limits first (F38).
+- **Revisit if:** the tests give another soil name, or PI below 7.
+
 ## Findings
 
 ### F19 · Garut sand is coarser than the Atterberg sieve
@@ -100,6 +110,7 @@ prepared.
 
 - **Keywords:** soil
 - Where does the clay come from, and how much is needed?
+- **Status:** source answered by D25. The amount is still open.
 
 ### Q3 · Atterberg limits in-house?
 
