@@ -229,6 +229,27 @@ What the thesis studies and how it is framed.
   assistant. **Unverified:** the supervisor has not seen either.
 - **Revisit if:** the final thesis adds Bab IV and V, or PI is measured.
 
+## Proposals
+
+### P8 · Outline of Bab III
+
+- **Keywords:** density, grain size, frequency, Vp, saturation, cycles, repeatability
+- Sections: III.1 plan and variables; III.2 soil and first tests; III.3 rig;
+  III.4 sample preparation; III.5 calibration and trial runs; III.6 test
+  procedure; III.7 data processing; III.8 place and schedule.
+- Six conditions that share one middle condition (three densities, three
+  frequencies, two grain sizes), three samples each: 18 tests. A full
+  combination would be 18 conditions and 54 tests, too many for the lab time
+  (C1).
+- The soil is mixed with water before it goes into the box. In a saturated
+  sample the water content sets the dry density, so density is varied through
+  the water content. Saturation is computed from weight and volume.
+- Density and frequency values and the block length come from trial runs.
+  The rig and the lab dates are not confirmed (C2), so the text says "plan".
+- S2's Figure III.1 is adapted for the rig, with the S-wave labels changed to
+  P. Needs Tsabita's permission.
+- **Status:** waiting for Arra's approval.
+
 ## Open questions
 
 ### Q1 · Thesis sentence

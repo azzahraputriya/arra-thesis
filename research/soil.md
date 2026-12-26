@@ -33,6 +33,21 @@ prepared.
   grain size and Atterberg limits first (F38).
 - **Revisit if:** the tests give another soil name, or PI below 7.
 
+### D28 · Vary grain size by sieving the same soil to two maximum sizes
+
+- **Date:** 2026-12-27 · **Status:** provisional, waiting for the supervisor
+- **Keywords:** grain size, sandy clay, plasticity index, soil
+- **What:** The same natural soil is sieved to two maximum grain sizes:
+  passing No. 10 (2 mm) and passing No. 40 (0,425 mm). Nothing is mixed in,
+  so D11 holds. Grain size is measured on both.
+- **Why:** Arra chose it on 2026-12-27 over dropping the variable. The
+  Atterberg test uses soil passing No. 40, so both samples share one
+  measured PI. The difference is the 0,425 to 2 mm part.
+- **Risk:** a finer cut also raises the clay share. If little soil lies
+  between the two sieves, the samples are nearly the same: check the
+  gradation curve first.
+- **Revisit if:** the supervisor names another way, or that part is small.
+
 ## Findings
 
 ### F19 · Garut sand is coarser than the Atterberg sieve
@@ -105,6 +120,7 @@ prepared.
 - With a natural soil that is not mixed (D11), how is grain size varied:
   sieving into fractions, or different batches? Bab I does not say yet.
   Ask the supervisor.
+- **Status:** provisional answer in D28.
 
 ### Q2 · Clay source
 
