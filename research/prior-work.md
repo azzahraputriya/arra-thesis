@@ -110,6 +110,17 @@ permission. Section and table numbers in this folder refer to those drafts.
   using elastic wave velocity*, PhD thesis, McGill University, 2006. Key
   `Mantegh2006`. Read in parts.
 
+### S13 · Fitri Desnita (2026), Ottawa sand, P-wave
+
+- **Keywords:** Vp, liquefaction, grain size, pore water pressure
+- Fitri Desnita (10221045), *Pendugaan Potensi Likuefaksi Tanah Menggunakan
+  Analisis Gelombang P Melalui Eksperimen Laboratorium dengan Medium Pasir
+  Ottawa*, Tugas Akhir, Sarjana Fisika ITB, dated 13 February 2026.
+  Supervisor: Gunawan Handayani. Text read in full on 2026-12-26 from the
+  PDF Arra shared; pp. 17, 30, 32 and 33 also checked as page images.
+- The PDF stays out of this repo, like S1 and S2. Its usage page says
+  quoting or summarising needs the author's permission.
+
 ## Findings
 
 ### F13 · Plasticity index 7 separates sand-like from clay-like soil
@@ -291,6 +302,22 @@ permission. Section and table numbers in this folder refer to those drafts.
   Pressbooks copy, read on 2026-12-22; ISBN and licence from the book's
   copyright page as indexed by web search; Crossref record of the Kramer
   and Stewart book.
+
+### F44 · The P-wave alone no longer sets this thesis apart
+
+- **Keywords:** Vp, sandy clay, prior work
+- S13 already used Vp to look for liquefaction, in the same lab, with a
+  similar acrylic box, a shaking table and the sonic viewer, under the same
+  supervisor. D13's reason "S1 and S2 used the S-wave, so the P-wave sets
+  her thesis apart" no longer holds by itself.
+- What S13 does not have: clay (Ottawa sand only), Atterberg limits, a
+  frequency series, Vp between counted blocks of cycles, repeats, or error
+  bars.
+- Bab II.1.3 says no source read tested Vp after a saturated skeleton
+  softened. S13 did report that (F42), so the sentence needs correcting.
+  F29 and F33 say the same and are out of date on this point. Bab I names
+  only S1 and S2 as earlier work in this lab.
+- **Source:** S13 I.2, III.2–III.3, IV.2–IV.4.
 
 ## Open questions
 

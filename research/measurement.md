@@ -221,6 +221,56 @@ trusted.
   rounded. Check on the oscilloscope before Bab III fixes the method.
 - **Source:** S2 Tables IV.1 and IV.2 and III.3.1, read on 2026-12-23.
 
+### F42 · S13 reports a lower Vp at liquefaction
+
+- **Keywords:** Vp, liquefaction, grain size, prior work
+- Arrival time and Vp, with Vp = 7 cm / tp (7 cm is back-calculated; the
+  text does not state it):
+
+  | Sample | Dry | Initial (wetted) | Liquefied | After shaking |
+  |---|---|---|---|---|
+  | Sieve <24 | 50 us, 1.400 | 51 us, 1.372,55 | 53 us, 1.320,75 | 51 us, 1.372,55 |
+  | Sieve 24 | 40 us, 1.750 | 41 us, 1.707,32 | 43 us, 1.627,91 | 41 us, 1.707,32 |
+  | Remixed | 45 us, 1.555,56 | 50 us, 1.400 | 53 us, 1.320,75 | 51 us, 1.372,55 |
+
+  Vp in m/s. For sieve <24 the table prints 2.320,75 (liquefied) and
+  1.320,75 (after); the values above are recomputed from the printed tp.
+- S13 reads this as Vp falling when pore pressure rises and partly
+  recovering afterwards, and says signal amplitude falls too.
+- **Our arithmetic:** (Vp/Vp₀)² from initial to liquefied is 0,93, 0,91 and
+  0,89.
+- **Source:** S13 Tables IV.1 and IV.II (pp. 30, 33), Fig. IV.3 (p. 32).
+
+### F43 · S13's Vp values do not yet show that Vp tracks stiffness
+
+- **Keywords:** Vp, saturation, density, pore water pressure, repeatability
+- The drop is only 2–3 us, and tp is listed in whole us. One step is about
+  2% of Vp and 4% of Vp². No repeats or error bars are given.
+- Dry sand is faster than wetted sand in all three samples. S4 found the
+  opposite: about 500 m/s at B = 0 and 1.700 m/s near saturation (F26).
+  The wetted and liquefied values of sieve <24 and the remixed sample are
+  also below water alone (1.492 m/s).
+- In Fig. IV.3 the signal already swings strongly from about 10–20 us,
+  before the listed tp of 45–53 us, so tp is not the first visible
+  deviation. No zero-distance delay or acrylic wall correction is
+  described. The dry and initial curves overlap although their listed tp
+  differ by 5 us.
+- Density is the same dry and wetted (2,04; 1,91; 1,84 g/cm³), though water
+  adds mass. Dry sand at 2,04 would need a porosity of about 0,23 (grains
+  2,65 g/cm³ assumed). Saturation is judged by eye.
+- The two grain sizes also differ in density, so their effects on Vp cannot
+  be separated.
+- Pore pressure is 78,4 Pa, from an 8 mm water rise in a hose. **Our
+  arithmetic:** that equals the effective stress under only about 0,8–0,9 cm
+  of submerged sand, so it does not show zero effective stress in the whole
+  sample.
+- **Inference:** by F29 the skeleton is about 2% of a saturated Vp², so
+  losing all of it could not give a 7–11% drop. Gas bubbles, the arrival
+  pick or the reading step are other possible causes.
+- **Use:** cite S13 as prior work and for what it reports, not as proof
+  that (Vp/Vp₀)² measures stiffness.
+- **Source:** S13 pp. 30–34; F26, F29.
+
 ## Proposals
 
 ### P1 · Track Vs during shaking
@@ -274,6 +324,8 @@ trusted.
   waves, or must it stand alone? Bab II is written with S2 cited (D16).
 - **Status:** open. Arra takes it to the supervisor. It carries the part
   of Q9 that F26 did not settle.
+- **Update 2026-12-26:** S13 reports exactly this drop in sand (F42), but
+  its data do not settle the question (F43).
 
 ### Q12 · What time resolution and wave path does the rig allow?
 
@@ -282,3 +334,7 @@ trusted.
   20 or 30 cm sides instead of the 7 cm side (F41)? What is the delay at
   zero distance?
 - **Status:** open, to check in the lab.
+- **Update 2026-12-26:** S13 lists tp in whole us on what looks like the same
+  7 cm path (F42), so 0,01 ms is probably S2's rounding, not the limit. S13's
+  P arrivals (40–53 us) also disagree with S2's (110–120 us, F41). Ask Fitri
+  or the lab for the raw signals, the sampling interval and the delay.
