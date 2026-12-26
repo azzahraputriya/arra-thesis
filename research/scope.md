@@ -229,6 +229,26 @@ What the thesis studies and how it is framed.
   assistant. **Unverified:** the supervisor has not seen either.
 - **Revisit if:** the final thesis adds Bab IV and V, or PI is measured.
 
+### D29 · Bab III follows P8
+
+- **Date:** 2026-12-27 · **Status:** provisional, waiting for the supervisor and the lab
+- **Keywords:** density, grain size, frequency, Vp, saturation, cycles, repeatability
+- **What:** Bab III is drafted on P8's outline, with six conditions and 18
+  tests. It adds: the delay of the rig is found by filling the box with
+  water, whose wave speed is known (S4); an unshaken sample is read over the
+  same time to separate shaking from time; a ratio drop is read as a sign of
+  weakening, not proof of liquefaction (F26, F29).
+- **Figures:** the rig scheme is redrawn from S2's Figure III.1, not copied,
+  because this repo is public and Tsabita has not given permission yet. Both
+  figures come from `scripts/draw_ch3_figures.py`.
+- **Why:** Arra approved the outline on 2026-12-27.
+- **Unverified:** the water calibration, the slurry preparation and the 7 cm
+  path have not been tried on the rig. The schedule is the assistant's
+  estimate from C1. That clay is very impermeable is from Samtani and
+  Nowatzki 2006, p. 2-32 to 2-33.
+- **Revisit if:** the supervisor changes the variables, or trial runs show
+  that the arrival cannot be read in saturated clay.
+
 ## Proposals
 
 ### P8 · Outline of Bab III
@@ -248,7 +268,7 @@ What the thesis studies and how it is framed.
   The rig and the lab dates are not confirmed (C2), so the text says "plan".
 - S2's Figure III.1 is adapted for the rig, with the S-wave labels changed to
   P. Needs Tsabita's permission.
-- **Status:** waiting for Arra's approval.
+- **Status:** chosen by D29.
 
 ## Open questions
 
