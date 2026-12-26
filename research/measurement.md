@@ -25,7 +25,7 @@ trusted.
 
 ### D18 · Bab II equations are assumed to be used in the results
 
-- **Date:** 2026-12-21 · **Status:** provisional
+- **Date:** 2026-12-21 · **Status:** replaced by D27
 - **Keywords:** Vp, Vs, stiffness, plasticity index, cycles
 - **What:** Until Bab III and Bab IV exist, Bab II keeps numbered equations
   for v = L/Δt, M = ρVp², (Vp,N/Vp0)², Gmax = ρVs², PI = LL − PL and
@@ -50,6 +50,22 @@ trusted.
   without Vs a flat result cannot be told apart from no softening. Bab III
   then needs a saturation check, repeats (P4) and a fine time reading (Q12).
 - **Revisit if:** trial runs show no change in Vp, or the supervisor asks for Vs.
+
+### D27 · Bab II keeps only equations the thesis will use
+
+- **Date:** 2026-12-27 · **Status:** decided (replaces D18)
+- **Keywords:** Vp, Vs, stiffness, density, acceleration, plasticity index
+- **What:** The numbered equations for Gmax = ρVs² and δ = G_N/G_1 are
+  removed; both ideas stay as sentences. The paragraph on picking S-wave
+  arrivals (near-field effect, Yamashita 2009) is removed too. Eight
+  numbered equations remain: M = ρVp², (Vp,N/Vp0)², v = L/Δt, porosity and
+  void ratio, dry density, saturated density, a_max and PI.
+- **Why:** Only Vp is measured (D24), and δ needs strain-controlled tests
+  (F20, F22). Arra approved it on 2026-12-27.
+- **Considered:** adding S13's equations (stress, strain, Hooke, Young's
+  modulus). Rejected: this thesis does not compute them. σ' = σ − u stays
+  in a sentence.
+- **Revisit if:** Bab III drops one of the eight, or Vs is measured.
 
 ## Findings
 
