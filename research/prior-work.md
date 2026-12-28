@@ -361,7 +361,7 @@ permission. Section and table numbers in this folder refer to those drafts.
 - **`Menq2003` does not give M = K + 4G/3.** It gives M = ρVp² (Eq. 1.3) and
   the effects of void ratio and D50, but no bulk modulus. The K and G form is
   Eq. 1 of `MolinaGomez2024` (p. 676). Bab II.1.1 and Tabel II.1 cite Menq for
-  it. Not changed yet: it needs Arra's approval.
+  it. **Status:** corrected on 2026-12-28, after Arra approved it.
 - `Lee2012` (abstract) measured Vs during shaking only in small events. In
   large events it was read while pore pressure dissipated.
 - **Still not checked in full text:** `Astuto2023`, which Bab II cites five
