@@ -54,7 +54,7 @@ When an ARS skill produces thesis text, follow these rules over its defaults:
 
 - `template/itbfisika.cls` is the ITB Sarjana Fisika format. Never edit it
   while writing, and never generate your own preamble or document class.
-  Change it only in a PR about the format itself.
+  Change it only when asked to change the format itself, in its own commit.
 - `thesis/main.tex` holds the identity (`\judul`, `\penulis`, `\pembimbing`,
   ...) and the page order. Fixed pages are commands (`\sampul`,
   `\pengesahan`, `\daftarisi`, ...). Don't rewrite them by hand.
