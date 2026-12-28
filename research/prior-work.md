@@ -347,6 +347,28 @@ permission. Section and table numbers in this folder refer to those drafts.
 - **Source:** the open copies of the other sources, the S1 and S2 drafts,
   Crossref and OpenAlex, read by the assistant on 2026-12-28.
 
+### F46 · Four more sources checked in full text, 2026-12-28
+
+- **Keywords:** citation, Vp, Vs, saturation, grain size
+- Continues F45. Arra approved its corrections, and they are in Bab I and II.
+- `Desnita2026` supports every statement Bab I and II make about it: Vp falls
+  at liquefaction and rises again afterwards, and arrival times differ by 2
+  to 3 us (Tables IV.1 and IV.II). Two things to know: it also reports a
+  higher Vp in the finer sand (p. 31), and its three shakings of one sample
+  (p. 36) are not repeats of each condition.
+- `Mantegh2006` supports both statements made about it. `Earle2019` is confirmed for Figure
+  9.1.2 and for S-waves not travelling through liquids.
+- **`Menq2003` does not give M = K + 4G/3.** It gives M = ρVp² (Eq. 1.3) and
+  the effects of void ratio and D50, but no bulk modulus. The K and G form is
+  Eq. 1 of `MolinaGomez2024` (p. 676). Bab II.1.1 and Tabel II.1 cite Menq for
+  it. Not changed yet: it needs Arra's approval.
+- `Lee2012` (abstract) measured Vs during shaking only in small events. In
+  large events it was read while pore pressure dissipated.
+- **Still not checked in full text:** `Astuto2023`, which Bab II cites five
+  times. No copy could be opened.
+- **Source:** the PDF Arra shared, and archived copies of the other sources,
+  read by the assistant on 2026-12-28.
+
 ## Open questions
 
 ### Q6 · Has the sand-to-clay idea been done?
