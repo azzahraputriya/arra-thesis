@@ -133,13 +133,13 @@ one by one (format in `research/README.md`), so git history is the changelog.
   and `git pull --ff-only origin main` at the start of every session and before
   every commit, and check after each push that `git status -sb` shows no ahead
   or behind count. Don't leave work on other branches.
-- Before each commit: `make` passes (lint, style, build). Then `git pull
-  --rebase origin main`, commit, `git push origin main`. Never force-push,
-  never rewrite or delete `main`.
+- Before each commit: `make` (lint, build) and `make style` both pass. Then
+  `git pull --ff-only origin main`, commit, `git push origin main`. Never
+  force-push, never rewrite or delete `main`.
 - Commit titles use conventional commits with the thesis area as scope, e.g.
   `feat(lit-review): map studies on X`, `docs(ch2): plan method chapter`,
   `chore: update ARS plugin`. `git log` reads as the list of progress.
-- Commit bodies carry the record a PR body used to hold:
+- Commit bodies carry the record of each piece of progress:
   - **Found or decided:** what the thesis now knows or has chosen, in plain
     words. A reader of `git log` should get the progress from this alone.
   - **Changed:** which chapters, sections or trail files changed, at the
