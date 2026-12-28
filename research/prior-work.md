@@ -34,6 +34,10 @@ The S1 and S2 PDFs are kept out of this repo on purpose. They are
 unpublished, and their usage page says copying needs the author's
 permission. Section and table numbers in this folder refer to those drafts.
 
+**Update 2026-12-28:** the authors of S1, S2 and S13 approve quoting and
+summarising their theses here (reported by Afief, nothing in writing seen).
+The PDFs still stay out of this repo.
+
 ### S4 · Ishihara and Tsukamoto (2004), imperfectly saturated sands
 
 - **Keywords:** Vp, Vs, saturation, liquefaction
@@ -119,7 +123,8 @@ permission. Section and table numbers in this folder refer to those drafts.
   Supervisor: Gunawan Handayani. Text read in full on 2026-12-26 from the
   PDF Arra shared; pp. 17, 30, 32 and 33 also checked as page images.
 - The PDF stays out of this repo, like S1 and S2. Its usage page says
-  quoting or summarising needs the author's permission.
+  quoting or summarising needs the author's permission. Given: see the
+  update under S3.
 
 ## Findings
 
