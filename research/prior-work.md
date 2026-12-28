@@ -394,7 +394,8 @@ The PDFs still stay out of this repo.
   clay has an average ratio of 0,990 at 73% porosity (Table II). A saturated
   sandy clay with high porosity may therefore read slightly below water. The
   check in Bab III, which rejects only a much lower value, still holds.
-- Neither change is in the thesis yet: both need Arra's approval.
+- **Status:** both changes made in Bab II on 2026-12-28, after Arra approved
+  them.
 - **Still not checked in full text:** `Astuto2023`, `Sun2024`, `Gu2022` and
   `Idriss1978`.
 - **Source:** the six PDFs, read by the assistant on 2026-12-28.
