@@ -9,7 +9,7 @@ This repo uses `AGENTS.md` for agent instructions (`CLAUDE.md` points to it for 
 - **Claude Code:** Open this folder and trust it. A session-start hook (`scripts/check_setup.py`) installs the `academic-research-skills` plugin when the current Claude account doesn't have it. If the ARS skills don't show up right after that, start a new session. Turn on auto-update in `/plugin`.
 - **Other agents (Codex, Cursor, Antigravity, etc.):** They read `AGENTS.md` automatically. Install ARS using your agent's skill loader or the companion [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) suite if needed.
 
-Check it works: run `python3 scripts/check_setup.py`. It prints nothing when all is well. Then run `/ars-plan` and describe the thesis.
+Check it works: run `python3 scripts/check_setup.py`. It prints nothing when all is well. It also turns on the git hook that checks that each thesis commit says whether ARS was used, so run it once in each new copy of the repo if you don't use Claude Code. Then run `/ars-plan` and describe the thesis.
 
 ### Paper search
 

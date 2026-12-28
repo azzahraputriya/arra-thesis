@@ -9,6 +9,9 @@ Code installs it after someone accepts a prompt, and T3 Code never shows that
 prompt. Each Claude account on a machine also keeps its own plugins. So this
 script installs ARS when the current account doesn't have it.
 
+It also turns on the git hooks in .githooks/, which git leaves off in a new copy
+of a repo. They check that each thesis commit says whether ARS was used.
+
 It prints nothing when all is well. Otherwise it prints what the agent must
 know. It always exits 0, so a failed install never blocks a session.
 """
@@ -81,8 +84,24 @@ def check_paper_search():
     )
 
 
+def check_git_hooks():
+    def config(*args):
+        return subprocess.run(["git", "config", *args], cwd=ROOT, capture_output=True, text=True)
+
+    current = config("--get", "core.hooksPath").stdout.strip()
+    if current == ".githooks":
+        return None
+    if not current and config("core.hooksPath", ".githooks").returncode == 0:
+        return None
+    return (
+        "The git hook that checks the `ARS:` line of a commit is off "
+        f"(core.hooksPath is {current or 'not set and could not be changed'}). Tell the user. Until it is "
+        "fixed, run `python3 scripts/check_commit.py --range origin/main..HEAD` before each push."
+    )
+
+
 def main():
-    problems = [message for message in (check_ars(), check_paper_search()) if message]
+    problems = [message for message in (check_git_hooks(), check_ars(), check_paper_search()) if message]
     if problems:
         print("arra-thesis setup check:\n- " + "\n- ".join(problems))
 

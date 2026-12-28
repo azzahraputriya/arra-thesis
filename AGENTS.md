@@ -156,6 +156,20 @@ one by one (format in `research/README.md`), so git history is the changelog.
   - **Trail:** every `research/` ID touched, one by one, or `Trail: none`.
   - **AI:** what AI did in this commit, or `none`. This is the record for the
     thesis's AI-use statement later.
+  - **ARS:** whether ARS was used, in one of the three forms below.
+- Every commit that changes `thesis/` or `research/` has an `ARS:` line, so
+  work done without ARS always shows:
+  - `ARS: academic-paper, revision`: the ARS skill and mode that did the work.
+  - `ARS: small edit`: a direct edit that "Working with Arra" allows.
+  - `ARS: not used, <reason>`: ARS should have been used but wasn't. Tell Arra
+    too.
+
+  A git hook refuses a commit without the line, and CI checks it again after
+  the push. When Claude commits, the hook also checks that this session really
+  called the skill the line names. If the hook refuses, make the line true:
+  never skip the hook with `--no-verify`, and never write `small edit` for
+  larger work. `scripts/check_setup.py` turns the hook on. Claude Code runs it
+  by itself; other agents run it once in each new copy of the repo.
 - If a push is rejected (for example by a branch ruleset), say so plainly
   and keep the commit locally. Don't work around it with a PR or another
   branch unless Arra asks.

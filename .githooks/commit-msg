@@ -1,0 +1,4 @@
+#!/bin/sh
+# Refuses a thesis or research commit that doesn't say whether ARS was used.
+# scripts/check_setup.py turns this folder on (git config core.hooksPath).
+exec python3 scripts/check_commit.py --message "$1"
