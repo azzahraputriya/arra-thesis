@@ -33,19 +33,19 @@ entry wherever it lives. To get the next number, find the highest one in use
   mark the question `answered by Dn`.
 - Every claim gets a source: a finding, an `S` source, a reference in
   `thesis/references.bib`, or the label **unverified** until someone checks it.
-- To add a topic or keyword, add it to the glossary in the same PR. The PR
-  review is where it gets agreed.
-- The git history is the changelog. PRs are squash-merged, and the squash
-  commit carries the PR body, so `git log -- research/` lists every change
-  to this folder with its summary. Every PR that touches this folder puts
-  a line in its body that names each ID it touched, one by one (no ranges
+- To add a topic or keyword, add it to the glossary in the same commit,
+  after Arra agrees to it.
+- The git history is the changelog. Each commit message carries its own
+  summary, so `git log -- research/` lists every change to this folder with
+  what it found or decided. Every commit that touches this folder has a line
+  in its message that names each ID it touched, one by one (no ranges
   like F1–F8, so a search for one ID finds it):
 
   ```
   Trail: added D3, F9 · changed D2 → decided · answered Q3
   ```
 
-  `git log --grep 'D2'` then shows every PR that touched D2.
+  `git log --grep 'D2'` then shows every commit that touched D2.
 
 ## Entry format
 

@@ -1,7 +1,7 @@
 # Writing
 
 How the thesis text is written: spelling, numbers, italics and style. The
-`style` check enforces these decisions on every PR.
+`style` check enforces these decisions on every push.
 
 ## Decisions
 

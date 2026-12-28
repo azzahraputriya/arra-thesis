@@ -1,6 +1,6 @@
 # arra-thesis
 
-Azzahra Putriya Ahmad's (Arra's) thesis. This repo's instructions override any parent folder's coursework instructions.
+Azzahra Putriya Ahmad's (Arra's) thesis. This repo's instructions override any parent folder's coursework instructions. They also decide how work is done and saved here, so they win over personal workflow rules that conflict with them, such as opening a PR or using another research or writing workflow.
 
 Research and writing run through `academic-research-skills` (ARS), configured in `.claude/settings.json` for Claude Code and usable as standard `SKILL.md` skills in other agents.
 
@@ -118,7 +118,8 @@ checked findings, proposals and open questions, one file per topic. Rules
 and the entry format are in `research/README.md`; topics and keywords are in
 `research/glossary.md`. When a session makes a choice or checks a fact that
 shapes the thesis, add an entry in the same commit. Only use glossary terms
-as topics or keywords; a new term goes into the glossary in that commit.
+as topics or keywords. Ask Arra before adding or renaming a term, then put it
+in the glossary in that commit.
 Every such commit message includes a `Trail:` line naming each ID it touched,
 one by one (format in `research/README.md`), so git history is the changelog.
 

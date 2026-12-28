@@ -48,7 +48,7 @@ trusted.
 - **Why:** Arra's answer on 2026-12-27.
 - **Risk:** by F26 and F29 Vp may barely move when the skeleton softens, and
   without Vs a flat result cannot be told apart from no softening. Bab III
-  then needs a saturation check, repeats (P4) and a fine time reading (Q12).
+  then needs a saturation check, repeats (P4) and a fine time reading (Q13).
 - **Revisit if:** trial runs show no change in Vp, or the supervisor asks for Vs.
 
 ### D27 · Bab II keeps only equations the thesis will use
@@ -355,7 +355,7 @@ trusted.
 - **Update 2026-12-26:** S13 reports exactly this drop in sand (F42), but
   its data do not settle the question (F43).
 
-### Q12 · What time resolution and wave path does the rig allow?
+### Q13 · What time resolution and wave path does the rig allow?
 
 - **Keywords:** Vp, repeatability
 - Can the arrival be read to 0,1–0,5 us, and can the transducers sit on the
@@ -366,3 +366,5 @@ trusted.
   7 cm path (F42), so 0,01 ms is probably S2's rounding, not the limit. S13's
   P arrivals (40–53 us) also disagree with S2's (110–120 us, F41). Ask Fitri
   or the lab for the raw signals, the sampling interval and the delay.
+- **Update 2026-12-28:** renumbered from Q12, which writing.md already used.
+  Commits adcdc76 and 037aff3 call this question Q12.

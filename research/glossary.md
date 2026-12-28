@@ -1,7 +1,8 @@
 # Glossary
 
-The agreed topics and keywords for the [research trail](README.md). Add or
-rename a term only through a PR, so both of us agree on it first.
+The agreed topics and keywords for the [research trail](README.md). Ask
+Arra before you add or rename a term, then change it here in the same commit
+as the entry that needs it.
 
 ## Topics
 
