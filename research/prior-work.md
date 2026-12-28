@@ -319,6 +319,34 @@ permission. Section and table numbers in this folder refer to those drafts.
   only S1 and S2 as earlier work in this lab.
 - **Source:** S13 I.2, III.2–III.3, IV.2–IV.4.
 
+### F45 · Citation check of Bab I–III, 2026-12-28
+
+- **Keywords:** citation, Vp, Vs, saturation, liquefaction
+- ARS `citation-check` on 108 citation marks and 30 cited works. Nothing in
+  the thesis text was changed. Every cited work is in the reference list and
+  every listed work is cited. The 18 DOIs in the `.bib` file resolve to the
+  same titles, authors, volumes and pages, and OpenAlex marks none of them
+  as retracted. The Retraction Watch database itself was not searched.
+- **Two sentences say something else than their source:**
+  1. Bab I counts `Ma2026` among tests that measured the wave velocity
+     during shaking. Its bender elements malfunctioned during shaking, so Vs
+     was read before and after (PDF p. 3–4). Its soil was sand with 10%
+     silt.
+  2. Bab II.5.1 says resistance rises about twofold when the soil is "not
+     fully saturated". `Ishihara2004` (pp. 377, 384–385) gives twofold only
+     when B falls to about zero, at a saturation of about 90%.
+- **Second-hand limit:** the full-saturation limits in `Cordeiro2022` (p. 6)
+  come from Soares and Viana da Fonseca, which it cites.
+- **Reference list:** `Priatna2026` and `Sopianti2025` print "gelombang s",
+  "garut" and "ottawa" in lower case. `Ma2026` (10.53243/ICPMG2026-378) and
+  `Mantegh2006` (10.82308/29177) have DOIs that the `.bib` file lacks.
+- **Could not be checked against the full text this time:** `Astuto2023`,
+  `Desnita2026`, `Earle2019` (2nd edition), `Menq2003` and `Mantegh2006`.
+  Abstracts only: `Andrus2000`, `Boulanger2006`, `Dash2016`, `Gu2022`,
+  `Hamilton1982`, `Idriss1978`, `Lee2012`, `Sun2024` and `Vucetic1991`.
+- **Source:** the open copies of the other sources, the S1 and S2 drafts,
+  Crossref and OpenAlex, read by the assistant on 2026-12-28.
+
 ## Open questions
 
 ### Q6 · Has the sand-to-clay idea been done?
