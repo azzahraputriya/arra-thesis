@@ -374,6 +374,31 @@ The PDFs still stay out of this repo.
 - **Source:** the PDF Arra shared, and archived copies of the other sources,
   read by the assistant on 2026-12-28.
 
+### F47 · Six paywalled papers checked in full text, 2026-12-28
+
+- **Keywords:** citation, Vp, Vs, saturation, frequency, plasticity index
+- Continues F45 and F46. The papers were shared in the session and stay out
+  of this repo. All six support what Bab I and II say about them:
+  `Andrus2000` (p. 1015), `Boulanger2006`, `Dash2016`, `Hamilton1982`,
+  `Lee2012` and `Vucetic1991` (pp. 100-102, 104-105).
+- `Lee2012` used fine quartz sand. Vs was read during the small shaking
+  events. In the large event it could not be determined during shaking, or
+  while r_u was above about 0,94. Bab I's "pada getaran kecil" is right.
+- `Dash2016`: cyclic triaxial tests on Ahmedabad sand, relative density 54%,
+  100 kPa, 0,1 to 0,5 Hz, one stress ratio (0,128). Bab II still says that
+  only the abstract was read, which is no longer true.
+- **`Hamilton1982` limits a sentence in Bab II.1.3.** Bab II says a fully
+  saturated soil is slightly faster than water. That comes from Toyoura sand
+  (`Ishihara2004`). In fine, high-porosity marine sediments the velocity is
+  often below that of sea water, usually by no more than 3% (p. 1899): silty
+  clay has an average ratio of 0,990 at 73% porosity (Table II). A saturated
+  sandy clay with high porosity may therefore read slightly below water. The
+  check in Bab III, which rejects only a much lower value, still holds.
+- Neither change is in the thesis yet: both need Arra's approval.
+- **Still not checked in full text:** `Astuto2023`, `Sun2024`, `Gu2022` and
+  `Idriss1978`.
+- **Source:** the six PDFs, read by the assistant on 2026-12-28.
+
 ## Open questions
 
 ### Q6 · Has the sand-to-clay idea been done?
