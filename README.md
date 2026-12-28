@@ -6,17 +6,17 @@ Azzahra Putriya Ahmad (10223085)
 
 This repo uses `AGENTS.md` for agent instructions (`CLAUDE.md` points to it for Claude Code) and [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) (ARS) for research workflows.
 
-- **Claude Code:** Open this folder and trust it, then accept the prompt to install the `academic-research-skills` plugin (configured in `.claude/settings.json`). Turn on auto-update in `/plugin`.
+- **Claude Code:** Open this folder and trust it. A session-start hook (`scripts/check_setup.py`) installs the `academic-research-skills` plugin when the current Claude account doesn't have it. If the ARS skills don't show up right after that, start a new session. Turn on auto-update in `/plugin`.
 - **Other agents (Codex, Cursor, Antigravity, etc.):** They read `AGENTS.md` automatically. Install ARS using your agent's skill loader or the companion [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) suite if needed.
 
-Check it works: run `/ars-plan` and describe the thesis.
+Check it works: run `python3 scripts/check_setup.py`. It prints nothing when all is well. Then run `/ars-plan` and describe the thesis.
 
 ### Paper search
 
 Agents search paper databases through [paper-search-mcp](https://github.com/openags/paper-search-mcp). Set it up once per machine:
 
 1. Install [uv](https://docs.astral.sh/uv/), then run `uv tool install paper-search-mcp --with "mcp<2"`. The pin is needed: version 0.1.4 doesn't declare it and fails to start with `mcp` 2.x.
-2. Register `paper-search-mcp` as an MCP server named `paper-search` for your agent. In T3 Code it is set for this project; in Claude Code, run `claude mcp add paper-search -- paper-search-mcp`.
+2. Register `paper-search-mcp` as an MCP server named `paper-search` for your agent. In T3 Code, add it to this project's MCP servers. This is saved on each machine, so do it again if you add the project again. In Claude Code, run `claude mcp add paper-search -- paper-search-mcp`.
 3. Optional: put a free Semantic Scholar key in `~/.config/paper-search-mcp/.env` as `PAPER_SEARCH_MCP_SEMANTIC_SCHOLAR_API_KEY=...` to avoid rate limits. For better full-text coverage, add `PAPER_SEARCH_MCP_UNPAYWALL_EMAIL=` (any contact email) and a free [CORE](https://core.ac.uk/services/api) key as `PAPER_SEARCH_MCP_CORE_API_KEY=`. Keys never go in this repo.
 
 Sci-Hub stays off; see `AGENTS.md`.

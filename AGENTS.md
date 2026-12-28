@@ -4,6 +4,14 @@ Azzahra Putriya Ahmad's (Arra's) thesis. This repo's instructions override any p
 
 Research and writing run through `academic-research-skills` (ARS), configured in `.claude/settings.json` for Claude Code and usable as standard `SKILL.md` skills in other agents.
 
+**Check the tools first.** Before the first piece of thesis work in a session,
+check that the ARS skills (`academic-research-skills:...`) and the
+`paper-search` tools are available to you. In Claude Code, a hook runs
+`scripts/check_setup.py` at session start and installs ARS when it is missing.
+If either is still missing, run that script yourself, follow what it says, and
+tell Arra in one line. Never do work that needs ARS without it, and never
+leave a missing tool unmentioned.
+
 ## Working with Arra
 
 Arra doesn't write LaTeX and shouldn't have to learn it, or learn the tools
