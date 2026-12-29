@@ -67,6 +67,20 @@ trusted.
   in a sentence.
 - **Revisit if:** Bab III drops one of the eight, or Vs is measured.
 
+### D30 · Compute M only when the sample height changes
+
+- **Date:** 2026-12-29 · **Status:** decided
+- **Keywords:** Vp, stiffness, density, saturation
+- **What:** The stiffness ratio comes from Vp alone when the sample height
+  stays the same. M = ρVp² is computed only when the height changes, with
+  void ratio, porosity and saturated density worked out again. Initial M is
+  not reported in a table. All eight equations of D27 stay.
+- **Why:** Arra's choice on 2026-12-29. The planned results are Vp0 and the
+  stiffness ratio, so M is needed only when the density changes.
+- **Considered:** a table of initial M per condition, which would show
+  differences in starting stiffness that the ratio hides. Not chosen.
+- **Revisit if:** the supervisor asks for stiffness values, not only ratios.
+
 ## Findings
 
 ### F3 · Both theses detect liquefaction by eye
