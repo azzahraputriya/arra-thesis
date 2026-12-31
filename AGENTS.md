@@ -5,12 +5,18 @@ Azzahra Putriya Ahmad's (Arra's) thesis. This repo's instructions override any p
 Research and writing run through `academic-research-skills` (ARS), configured in `.claude/settings.json` for Claude Code and usable as standard `SKILL.md` skills in other agents.
 
 **Check the tools first.** Before the first piece of thesis work in a session,
-check that the ARS skills (`academic-research-skills:...`) and the
+check that the ARS skills and the
 `paper-search` tools are available to you. In Claude Code, a hook runs
 `scripts/check_setup.py` at session start and installs ARS when it is missing.
 If either is still missing, run that script yourself, follow what it says, and
 tell Arra in one line. Never do work that needs ARS without it, and never
 leave a missing tool unmentioned.
+
+Codex discovers the five ARS skills in `.agents/skills/` under their short
+names, e.g. `deep-research` is Claude's `academic-research-skills:deep-research`.
+At the first thesis task, verify the installed plugin with
+`python3 scripts/check_setup.py`. For each applicable skill, follow its
+local instructions to read the full installed version before doing the work.
 
 ## Working with Arra
 

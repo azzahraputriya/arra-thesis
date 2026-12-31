@@ -15,6 +15,7 @@ of a repo. They check that each thesis commit says whether ARS was used.
 It prints nothing when all is well. Otherwise it prints what the agent must
 know. It always exits 0, so a failed install never blocks a session.
 """
+import argparse
 import json
 import os
 import shutil
@@ -101,6 +102,19 @@ def check_git_hooks():
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--ars-skill", help="Print the installed SKILL.md path for Codex")
+    args = parser.parse_args()
+    if args.ars_skill is not None:
+        name = args.ars_skill
+        root = ars_path()
+        if root and name and Path(name).name == name and name != "..":
+            skill = Path(root) / name / "SKILL.md"
+            if skill.is_file():
+                print(skill)
+                return
+        parser.error(f"ARS skill unavailable: {name}")
+
     problems = [message for message in (check_git_hooks(), check_ars(), check_paper_search()) if message]
     if problems:
         print("arra-thesis setup check:\n- " + "\n- ".join(problems))
